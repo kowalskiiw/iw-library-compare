@@ -1492,90 +1492,14 @@
     "properties": [],
     "values": []
   },
-  "status": "in-review",
+  "status": "merged",
   "statusInfo": {
-    "checkedAt": "2026-11-27T13:39:54.489Z",
-    "librarySnapshotAt": "2026-11-27T12:57:59.948Z",
-    "done": 0,
+    "checkedAt": "2026-11-30T07:43:03.886Z",
+    "librarySnapshotAt": "2026-11-30T07:42:48.082Z",
+    "done": 155,
     "total": 155,
-    "pendingCount": 155,
-    "pending": [
-      {
-        "kind": "variable",
-        "id": "VariableID:34682:8",
-        "name": "Border/Default"
-      },
-      {
-        "kind": "variable",
-        "id": "VariableID:34682:9",
-        "name": "Border/Disabled"
-      },
-      {
-        "kind": "variable",
-        "id": "VariableID:34682:10",
-        "name": "Border/Focus Ring"
-      },
-      {
-        "kind": "variable",
-        "id": "VariableID:34682:12",
-        "name": "Status/Error"
-      },
-      {
-        "kind": "variable",
-        "id": "VariableID:34682:11",
-        "name": "Status/Info"
-      },
-      {
-        "kind": "variable",
-        "id": "VariableID:34682:14",
-        "name": "Status/Success"
-      },
-      {
-        "kind": "variable",
-        "id": "VariableID:34682:13",
-        "name": "Status/Warning"
-      },
-      {
-        "kind": "variable",
-        "id": "VariableID:34682:4",
-        "name": "Text/Default"
-      },
-      {
-        "kind": "variable",
-        "id": "VariableID:34682:7",
-        "name": "Text/Disabled"
-      },
-      {
-        "kind": "variable",
-        "id": "VariableID:34682:3",
-        "name": "Text/Label"
-      },
-      {
-        "kind": "variable",
-        "id": "VariableID:34682:6",
-        "name": "Text/Placeholder"
-      },
-      {
-        "kind": "variable",
-        "id": "VariableID:34682:5",
-        "name": "Text/Secondary"
-      },
-      {
-        "kind": "variable",
-        "id": "VariableID:34662:3",
-        "name": "Black"
-      },
-      {
-        "kind": "variable",
-        "id": "VariableID:34662:58",
-        "name": "Blue/100"
-      },
-      {
-        "kind": "variable",
-        "id": "VariableID:34662:57",
-        "name": "Blue/150"
-      }
-    ],
-    "mergedAt": null
+    "pendingCount": 0,
+    "pending": [],
+    "mergedAt": "2026-11-30T07:43:03.886Z"
   }
 }
