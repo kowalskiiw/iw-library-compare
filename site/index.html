@@ -9,15 +9,22 @@
 <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-<header class="site-header">
+<header class="site-header with-search">
   <a class="brand" href="./">IW Design Library <span>/ Library comparisons</span></a>
-  <div class="header-right"><span id="count"></span></div>
+  <div class="header-right">
+    <div class="header-search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+      <label class="sr-only" for="search">Search comparisons</label>
+      <input id="search" type="search" autocomplete="off" placeholder="Search number, ticket or branch name…">
+    </div>
+    <!-- The IW Design Library file in Figma. Change this one link if the library ever moves. -->
+    <a href="https://www.figma.com/design/e9id05pwA4x9x8DtJgwWXR/IW-Design-Library" target="_blank" rel="noopener">Design Library →</a>
+  </div>
 </header>
 
 <main class="container">
   <h1>Library comparisons</h1>
   <p class="sub">What changed between the IW Design Library and a Figma branch — one entry per branch. Click an entry to see what changed.</p>
-  <input id="search" class="search" type="search" placeholder="Search number, ticket or branch name…" aria-label="Search comparisons">
   <div id="list"></div>
   <p id="empty" class="empty" hidden>No comparisons yet.</p>
 </main>
@@ -81,7 +88,6 @@
     list.innerHTML = shown.map(card).join('');
     empty.hidden = shown.length > 0;
     empty.textContent = entries.length ? 'No comparison matches your search.' : 'No comparisons yet.';
-    $('count').textContent = `${entries.length} comparison${entries.length === 1 ? '' : 's'}`;
   }
 
   // ── modal ──
