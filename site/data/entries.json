@@ -1,5 +1,30 @@
 [
   {
+    "id": "sclw03dwBGEMIRbLIMoezp",
+    "version": "v2026.12.01.28",
+    "status": "in-review",
+    "title": "CXI-2152-Priority-Fix-5",
+    "createdAt": "2026-12-01T09:49:34.428Z",
+    "updatedAt": "2026-12-01T09:49:34.428Z",
+    "ticket": {
+      "key": "CXI-2152",
+      "url": "https://interwetten.atlassian.net/browse/CXI-2152",
+      "summary": "DS-Priority-Fix-5",
+      "type": "UX Task"
+    },
+    "branchUrl": "https://www.figma.com/design/e9id05pwA4x9x8DtJgwWXR/branch/sclw03dwBGEMIRbLIMoezp/IW-Design-Library",
+    "confluenceUrl": "https://interwetten.atlassian.net/wiki/spaces/CXI/pages/3261104139/v2026.12.01.28",
+    "summary": {
+      "namingOnly": false,
+      "affected": 95,
+      "renamed": 73,
+      "propertyChanges": 0,
+      "visualChanges": 2,
+      "styles": 0,
+      "variables": 0
+    }
+  },
+  {
     "id": "83QARJq9AfjjZ5fCJi4Lqh",
     "version": "v2026.11.30.24",
     "status": "merged",
