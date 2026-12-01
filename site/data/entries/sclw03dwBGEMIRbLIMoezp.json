@@ -1971,90 +1971,14 @@
     "properties": [],
     "values": []
   },
-  "status": "in-review",
+  "status": "merged",
   "statusInfo": {
-    "checkedAt": "2026-12-01T09:49:34.433Z",
-    "librarySnapshotAt": "2026-12-01T09:47:45.145Z",
-    "done": 0,
+    "checkedAt": "2026-12-01T09:58:07.876Z",
+    "librarySnapshotAt": "2026-12-01T09:57:49.135Z",
+    "done": 96,
     "total": 96,
-    "pendingCount": 96,
-    "pending": [
-      {
-        "kind": "component",
-        "id": "21740:745",
-        "name": ".Action Popover Base/Content"
-      },
-      {
-        "kind": "component",
-        "id": "14381:16678",
-        "name": ".Aspect Ratio Base/Landscape"
-      },
-      {
-        "kind": "component",
-        "id": "14381:16652",
-        "name": ".Aspect Ratio Base/Portrait"
-      },
-      {
-        "kind": "component",
-        "id": "10473:711",
-        "name": ".Avatar Base/L"
-      },
-      {
-        "kind": "component",
-        "id": "10473:704",
-        "name": ".Avatar Base/M"
-      },
-      {
-        "kind": "component",
-        "id": "10473:697",
-        "name": ".Avatar Base/S"
-      },
-      {
-        "kind": "component",
-        "id": "10473:718",
-        "name": ".Avatar Base/XL"
-      },
-      {
-        "kind": "component",
-        "id": "10473:690",
-        "name": ".Avatar Base/XS"
-      },
-      {
-        "kind": "component",
-        "id": "10473:725",
-        "name": ".Avatar Base/XXL"
-      },
-      {
-        "kind": "component",
-        "id": "24617:1407",
-        "name": ".Bet Info Popover Base/Bottom"
-      },
-      {
-        "kind": "component",
-        "id": "21740:765",
-        "name": ".Bet Info Popover Base/Horizontal"
-      },
-      {
-        "kind": "component",
-        "id": "21740:755",
-        "name": ".Bet Info Popover Base/Vertical"
-      },
-      {
-        "kind": "component",
-        "id": "13309:17073",
-        "name": ".Bet Overlay Base/League"
-      },
-      {
-        "kind": "component",
-        "id": "13297:14988",
-        "name": ".Bet Overlay Base/List Item"
-      },
-      {
-        "kind": "component",
-        "id": "13301:16751",
-        "name": ".Bet Overlay Base/More Bets"
-      }
-    ],
-    "mergedAt": null
+    "pendingCount": 0,
+    "pending": [],
+    "mergedAt": "2026-12-01T09:58:07.876Z"
   }
 }
