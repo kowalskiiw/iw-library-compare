@@ -111,10 +111,10 @@ export function buildStorage(entry, { siteUrl } = {}) {
   const pg = entry.pages;
   if (pg.added.length || pg.removed.length || pg.renamed.length) {
     out.push(h(2, 'Pages'));
-    out.push(ul([
-      ...pg.renamed.map((p) => `Renamed: ${code(p.oldName)} → ${code(p.name)}`),
-      ...pg.added.map((p) => `Added: ${code(p.name)}`),
-      ...pg.removed.map((p) => `Removed: ${code(p.name)}`),
+    out.push(table(['Change', 'Page'], [
+      ...pg.renamed.map((p) => [lozenge(changeBadge({ oldName: p.oldName }, 'changed')), `${code(p.oldName)} → ${code(p.name)}`]),
+      ...pg.added.map((p) => [lozenge(changeBadge({}, 'added')), code(p.name)]),
+      ...pg.removed.map((p) => [lozenge(changeBadge({}, 'removed')), code(p.name)]),
     ]));
   }
 
@@ -122,13 +122,13 @@ export function buildStorage(entry, { siteUrl } = {}) {
   const comps = entry.components;
   if (comps.added.length) {
     out.push(h(2, 'Components added'));
-    out.push(table(['Component', 'Page'], comps.added.map((c) => [link(addedLink(entry, c.id), c.name), esc(c.page)])));
+    out.push(table(['Change', 'Component', 'Page'], comps.added.map((c) => [lozenge(changeBadge({}, 'added')), link(addedLink(entry, c.id), c.name), esc(c.page)])));
   }
   if (comps.removed.length) {
     out.push(h(2, 'Components removed'));
-    out.push(table(['Component', 'Page'], comps.removed.map((c) => {
+    out.push(table(['Change', 'Component', 'Page'], comps.removed.map((c) => {
       const href = removedLink(entry, c.id);
-      return [href ? link(href, c.name) : esc(c.name), esc(c.page)];
+      return [lozenge(changeBadge({}, 'removed')), href ? link(href, c.name) : esc(c.name), esc(c.page)];
     })));
   }
   if (comps.changed.length) {
@@ -138,7 +138,8 @@ export function buildStorage(entry, { siteUrl } = {}) {
       out.push(h(3, `${grp.page} (${grp.items.length})`));
       out.push(table(['Component', 'Was', 'Changes'], grp.items.map((c) => {
         const d = describeComponent(c);
-        return [link(libLink(entry, c.id), c.name), d.was ? code(d.was) : '—', lines(d.lines)];
+        const name = (c.oldName ? lozenge(changeBadge(c, 'changed')) + ' ' : '') + link(libLink(entry, c.id), c.name);
+        return [name, d.was ? code(d.was) : '—', lines(d.lines)];
       })));
     }
   }
