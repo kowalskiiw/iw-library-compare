@@ -235,3 +235,6 @@ mark.hl { background: rgba(113,122,255,0.25); color: var(--text); border-radius:
 
 /* variant count after an appearance change; the tooltip lists the variants */
 .vcount { color: var(--text-2); cursor: help; border-bottom: 1px dotted var(--muted); }
+
+/* a badge in front of a component name (renamed) */
+.badge + a.comp { margin-left: 4px; }

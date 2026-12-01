@@ -270,24 +270,25 @@ export function renderDetailBody(e) {
 
   const pg = e.pages;
   if (pg.added.length || pg.removed.length || pg.renamed.length) {
-    h.push('<h2>Pages</h2><ul class="plain">' + [
-      ...pg.renamed.map((p) => `Renamed: ${code(p.oldName)} → ${code(p.name)}`),
-      ...pg.added.map((p) => `Added: ${code(p.name)}`),
-      ...pg.removed.map((p) => `Removed: ${code(p.name)}`),
-    ].map((x) => `<li>${x}</li>`).join('') + '</ul>');
+    h.push('<h2>Pages</h2>');
+    h.push(table(['Change', 'Page'], [
+      ...pg.renamed.map((p) => [badge(changeBadge({ oldName: p.oldName }, 'changed')), `${code(p.oldName)} → ${code(p.name)}`]),
+      ...pg.added.map((p) => [badge(changeBadge({}, 'added')), code(p.name)]),
+      ...pg.removed.map((p) => [badge(changeBadge({}, 'removed')), code(p.name)]),
+    ], [14, 86]));
   }
 
   const c = e.components;
   if (c.added.length) {
     h.push('<h2>Components added</h2>');
-    h.push(table(['Component', 'Page'], c.added.map((x) => [ext(addedLink(e, x.id), x.name, 'comp'), esc(x.page)]), [60, 40]));
+    h.push(table(['Change', 'Component', 'Page'], c.added.map((x) => [badge(changeBadge({}, 'added')), ext(addedLink(e, x.id), x.name, 'comp'), esc(x.page)]), [14, 56, 30]));
   }
   if (c.removed.length) {
     h.push('<h2>Components removed</h2>');
-    h.push(table(['Component', 'Page'], c.removed.map((x) => {
+    h.push(table(['Change', 'Component', 'Page'], c.removed.map((x) => {
       const href = removedLink(e, x.id);
-      return [href ? ext(href, x.name, 'comp') : esc(x.name), esc(x.page)];
-    }), [60, 40]));
+      return [badge(changeBadge({}, 'removed')), href ? ext(href, x.name, 'comp') : esc(x.name), esc(x.page)];
+    }), [14, 56, 30]));
   }
   if (c.changed.length) {
     const groups = groupByPage(c.changed);
@@ -313,7 +314,8 @@ export function renderDetailBody(e) {
     for (const grp of groups) {
       const rows = table(['Component', 'Was', 'Changes'], grp.items.map((x) => {
         const d = describeComponent(x);
-        return [ext(libLink(e, x.id), x.name, 'comp'), d.was ? code(d.was) : '—', lines(d.lines)];
+        const name = (x.oldName ? badge(changeBadge(x, 'changed')) + ' ' : '') + ext(libLink(e, x.id), x.name, 'comp');
+        return [name, d.was ? code(d.was) : '—', lines(d.lines)];
       }), [42, 20, 38]);
       h.push(`<details class="group"${openAll ? ' open' : ''}><summary><span class="g-name">${esc(grp.page)}</span> <span class="count">(${grp.items.length})</span></summary>${rows}</details>`);
     }
