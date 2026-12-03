@@ -1877,90 +1877,14 @@
     ],
     "values": []
   },
-  "status": "in-review",
+  "status": "merged",
   "statusInfo": {
-    "checkedAt": "2026-12-03T08:51:23.654Z",
-    "librarySnapshotAt": "2026-12-03T08:42:21.644Z",
-    "done": 0,
+    "checkedAt": "2026-12-03T09:03:38.288Z",
+    "librarySnapshotAt": "2026-12-03T09:03:18.240Z",
+    "done": 97,
     "total": 97,
-    "pendingCount": 97,
-    "pending": [
-      {
-        "kind": "component",
-        "id": "22323:89485",
-        "name": ".Progress Bar Base/Progress Item"
-      },
-      {
-        "kind": "component",
-        "id": "13503:3930",
-        "name": "5 Minute Break Banner"
-      },
-      {
-        "kind": "component",
-        "id": "13515:4292",
-        "name": "5 Minute Break Modal"
-      },
-      {
-        "kind": "component",
-        "id": "12637:2935",
-        "name": "Account status Badge"
-      },
-      {
-        "kind": "component",
-        "id": "21991:93270",
-        "name": "Action Popover Darkmode"
-      },
-      {
-        "kind": "component",
-        "id": "22334:1709",
-        "name": "Action Popover Lightmode"
-      },
-      {
-        "kind": "component",
-        "id": "21991:93910",
-        "name": "Alert Popover Darkmode"
-      },
-      {
-        "kind": "component",
-        "id": "12637:2946",
-        "name": "Apps Badge"
-      },
-      {
-        "kind": "component",
-        "id": "13537:6104",
-        "name": "Avatar Casino Bonus"
-      },
-      {
-        "kind": "component",
-        "id": "12869:3618",
-        "name": "Avatar Casino Game Provider"
-      },
-      {
-        "kind": "component",
-        "id": "10473:2829",
-        "name": "Avatar L"
-      },
-      {
-        "kind": "component",
-        "id": "10473:2732",
-        "name": "Avatar M"
-      },
-      {
-        "kind": "component",
-        "id": "10473:2635",
-        "name": "Avatar S"
-      },
-      {
-        "kind": "component",
-        "id": "10473:2926",
-        "name": "Avatar XL"
-      },
-      {
-        "kind": "component",
-        "id": "10473:2538",
-        "name": "Avatar XS"
-      }
-    ],
-    "mergedAt": null
+    "pendingCount": 0,
+    "pending": [],
+    "mergedAt": "2026-12-03T09:03:38.288Z"
   }
 }
