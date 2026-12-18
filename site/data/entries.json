@@ -1,5 +1,30 @@
 [
   {
+    "id": "t2VppWXJ0zolPf7nupU7Wt",
+    "version": "v2026.12.18.34",
+    "status": "in-review",
+    "title": "CXI-2177-LR-11-12",
+    "createdAt": "2026-12-18T08:26:39.925Z",
+    "updatedAt": "2026-12-18T08:26:39.925Z",
+    "ticket": {
+      "key": "CXI-2177",
+      "url": "https://interwetten.atlassian.net/browse/CXI-2177",
+      "summary": "Library-Release-2026-18-11",
+      "type": "UX Task"
+    },
+    "branchUrl": "https://www.figma.com/design/e9id05pwA4x9x8DtJgwWXR/branch/t2VppWXJ0zolPf7nupU7Wt/IW-Design-Library",
+    "confluenceUrl": "https://interwetten.atlassian.net/wiki/spaces/CXI/pages/3322150914/v2026.12.18.34",
+    "summary": {
+      "namingOnly": false,
+      "affected": 45,
+      "renamed": 2,
+      "propertyChanges": 3,
+      "visualChanges": 36,
+      "styles": 3,
+      "variables": 1
+    }
+  },
+  {
     "id": "5PqgHANnB9kuVARZsYYZlM",
     "version": "v2026.12.03.31",
     "status": "merged",

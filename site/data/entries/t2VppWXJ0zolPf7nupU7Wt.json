@@ -1,0 +1,1078 @@
+{
+  "id": "t2VppWXJ0zolPf7nupU7Wt",
+  "version": "v2026.12.18.34",
+  "title": "CXI-2177-LR-11-12",
+  "createdAt": "2026-12-18T08:26:39.925Z",
+  "updatedAt": "2026-12-18T08:26:39.925Z",
+  "branch": {
+    "url": "https://www.figma.com/design/e9id05pwA4x9x8DtJgwWXR/branch/t2VppWXJ0zolPf7nupU7Wt/IW-Design-Library",
+    "key": "t2VppWXJ0zolPf7nupU7Wt",
+    "fileName": "CXI-2177-LR-11-12",
+    "snapshotAt": "2026-12-18T08:26:15.949Z"
+  },
+  "library": {
+    "fileName": "IW Design Library",
+    "snapshotAt": "2026-12-18T08:24:39.840Z"
+  },
+  "ticket": {
+    "key": "CXI-2177",
+    "url": "https://interwetten.atlassian.net/browse/CXI-2177",
+    "summary": "Library-Release-2026-18-11",
+    "type": "UX Task"
+  },
+  "confluence": {
+    "id": "3322150914",
+    "url": "https://interwetten.atlassian.net/wiki/spaces/CXI/pages/3322150914/v2026.12.18.34"
+  },
+  "summary": {
+    "components": {
+      "library": 803,
+      "branch": 809,
+      "added": 6,
+      "removed": 0,
+      "affected": 39,
+      "renamed": 2,
+      "propertyChanges": 3,
+      "visualChanges": 36,
+      "descriptionChanges": 0,
+      "moved": 1
+    },
+    "styles": {
+      "library": 236,
+      "branch": 238,
+      "added": 2,
+      "removed": 0,
+      "changed": 1,
+      "valueChanges": 1
+    },
+    "variables": {
+      "library": 259,
+      "branch": 259,
+      "added": 0,
+      "removed": 0,
+      "changed": 1,
+      "valueChanges": 1
+    },
+    "pages": {
+      "added": 0,
+      "removed": 0,
+      "renamed": 1
+    },
+    "namingOnly": false
+  },
+  "pages": {
+    "added": [],
+    "removed": [],
+    "renamed": [
+      {
+        "id": "12799:21873",
+        "name": "Gamecards",
+        "oldName": "Gamecards ❌"
+      }
+    ]
+  },
+  "styles": {
+    "added": [
+      {
+        "id": "S:871b33bf57d7da835b950cc7f2268b712d2b13ce,",
+        "type": "text",
+        "name": "Body/Overline/S/Medium",
+        "value": "Roboto Medium · 10px · lh 14px · ls 5%"
+      },
+      {
+        "id": "S:09ec4863e2eeb1301e036fb92b2d6ce066f671ed,",
+        "type": "text",
+        "name": "Body/Overline/S/Regular",
+        "value": "Roboto Regular · 10px · lh 14px · ls 5%"
+      }
+    ],
+    "removed": [],
+    "changed": [
+      {
+        "id": "S:a7eaf59e50d2928c885d1fe656e197257e882cc8,",
+        "type": "paint",
+        "name": "Accent Light Mode/Blue/600",
+        "oldName": null,
+        "description": null,
+        "value": {
+          "from": "#1575CF",
+          "to": "#1072CD"
+        }
+      }
+    ]
+  },
+  "variables": {
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "VariableID:34662:40",
+        "collection": "Primitives",
+        "name": "Blue/600",
+        "type": "COLOR",
+        "oldName": null,
+        "oldCollection": null,
+        "description": null,
+        "values": [
+          {
+            "mode": "Default",
+            "from": "#1575CF",
+            "to": "#1072CD"
+          }
+        ]
+      }
+    ]
+  },
+  "components": {
+    "added": [
+      {
+        "id": "35676:5901",
+        "name": "Bet Status Badge",
+        "page": "Badges"
+      },
+      {
+        "id": "35674:2437",
+        "name": "general/moon",
+        "page": "Icons"
+      },
+      {
+        "id": "35674:2436",
+        "name": "general/moon-filled",
+        "page": "Icons"
+      },
+      {
+        "id": "35674:1737",
+        "name": "Logo News",
+        "page": "Logos"
+      },
+      {
+        "id": "35840:10064",
+        "name": "Radio Buttons List Dark",
+        "page": "Radio Buttons"
+      },
+      {
+        "id": "35840:10036",
+        "name": "Radio Buttons List with Helper Text Dark",
+        "page": "Radio Buttons"
+      }
+    ],
+    "removed": [],
+    "changed": [
+      {
+        "id": "10172:12156",
+        "page": "Alerts",
+        "name": ".Alert Base/Medium",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 1,
+          "total": 1
+        }
+      },
+      {
+        "id": "10172:12172",
+        "page": "Alerts",
+        "name": ".Alert Base/Small",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 1,
+          "total": 1
+        }
+      },
+      {
+        "id": "10424:12500",
+        "page": "Header",
+        "name": ".Responsible Gaming Bar Base/Item Colored",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 4,
+          "total": 4
+        }
+      },
+      {
+        "id": "10424:12525",
+        "page": "Header",
+        "name": ".Responsible Gaming Bar Base/Item Neutral",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 4,
+          "total": 4
+        }
+      },
+      {
+        "id": "12637:2935",
+        "page": "Badges",
+        "name": "Account Status Badge",
+        "oldName": "Account status Badge",
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": null
+      },
+      {
+        "id": "10172:12394",
+        "page": "Alerts",
+        "name": "Alerts Default (Inline)",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [
+          "→ Icon"
+        ],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 4,
+          "total": 16
+        }
+      },
+      {
+        "id": "10167:1036",
+        "page": "Alerts",
+        "name": "Banner",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 1,
+          "total": 4
+        }
+      },
+      {
+        "id": "12637:2876",
+        "page": "Badges",
+        "name": "Casino Badge",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 2,
+          "total": 16
+        }
+      },
+      {
+        "id": "12724:3820",
+        "page": "Checkboxes",
+        "name": "Checkbox bigger with text",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 14,
+          "total": 14
+        }
+      },
+      {
+        "id": "12769:990",
+        "page": "Checkboxes",
+        "name": "Checkbox bigger with text Dark",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 14,
+          "total": 14
+        }
+      },
+      {
+        "id": "12756:902",
+        "page": "Checkboxes",
+        "name": "Checkbox List Bigger",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 1,
+          "total": 1
+        }
+      },
+      {
+        "id": "12747:2383",
+        "page": "Checkboxes",
+        "name": "Checkbox List Default",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 1,
+          "total": 1
+        }
+      },
+      {
+        "id": "12769:1436",
+        "page": "Checkboxes",
+        "name": "Checkbox List Default Dark",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 1,
+          "total": 1
+        }
+      },
+      {
+        "id": "12756:1091",
+        "page": "Checkboxes",
+        "name": "Checkbox List Right",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 1,
+          "total": 1
+        }
+      },
+      {
+        "id": "12756:1275",
+        "page": "Checkboxes",
+        "name": "Checkbox List Right Bigger",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 1,
+          "total": 1
+        }
+      },
+      {
+        "id": "35465:96839",
+        "page": "Checkboxes",
+        "name": "Checkbox List Right Bigger Dark",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 1,
+          "total": 1
+        }
+      },
+      {
+        "id": "35465:96796",
+        "page": "Checkboxes",
+        "name": "Checkbox List Right Dark",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 1,
+          "total": 1
+        }
+      },
+      {
+        "id": "12803:3575",
+        "page": "Checkboxes",
+        "name": "Checkbox with text and provider",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 14,
+          "total": 14
+        }
+      },
+      {
+        "id": "14561:505",
+        "page": "Checkboxes",
+        "name": "Checkbox with text and provider Dark",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 14,
+          "total": 14
+        }
+      },
+      {
+        "id": "15061:201839",
+        "page": "Checkboxes",
+        "name": "Checkbox with text and sports icon",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 14,
+          "total": 14
+        }
+      },
+      {
+        "id": "15061:202106",
+        "page": "Checkboxes",
+        "name": "Checkbox with text and sports icon Dark",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 14,
+          "total": 14
+        }
+      },
+      {
+        "id": "12769:871",
+        "page": "Checkboxes",
+        "name": "Checkbox with text Dark",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 14,
+          "total": 14
+        }
+      },
+      {
+        "id": "8310:5712",
+        "page": "Icons",
+        "name": "flags/flags rectangle",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [
+          {
+            "property": "Country",
+            "value": "Neutral Flag"
+          }
+        ],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 1,
+        "variantsRemoved": 0,
+        "visual": null
+      },
+      {
+        "id": "8310:6677",
+        "page": "Icons",
+        "name": "flags/flags round",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [
+          {
+            "property": "Country",
+            "value": "Neutral Flag"
+          }
+        ],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 1,
+        "variantsRemoved": 0,
+        "visual": null
+      },
+      {
+        "id": "12799:22580",
+        "page": "Gamecards",
+        "name": "Gamecards",
+        "oldName": null,
+        "description": null,
+        "moved": {
+          "from": "Gamecards ❌",
+          "to": "Gamecards"
+        },
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 32,
+          "total": 32
+        }
+      },
+      {
+        "id": "10424:11464",
+        "page": "Header",
+        "name": "Header/Default",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 5,
+          "total": 6
+        }
+      },
+      {
+        "id": "27053:22174",
+        "page": "Header",
+        "name": "Header/Default - Header - Search",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 1,
+          "total": 1
+        }
+      },
+      {
+        "id": "27097:12591",
+        "page": "Header",
+        "name": "Header/Default - Header - Search - 1",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 1,
+          "total": 1
+        }
+      },
+      {
+        "id": "10424:11791",
+        "page": "Header",
+        "name": "Header/Live",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 5,
+          "total": 6
+        }
+      },
+      {
+        "id": "10424:12186",
+        "page": "Header",
+        "name": "Header/Magazine",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 2,
+          "total": 10
+        }
+      },
+      {
+        "id": "10424:11134",
+        "page": "Header",
+        "name": "Header/Sports",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 5,
+          "total": 6
+        }
+      },
+      {
+        "id": "19073:4579",
+        "page": "Header",
+        "name": "Header/Subpages",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 3,
+          "total": 6
+        }
+      },
+      {
+        "id": "14628:56625",
+        "page": "Accordions",
+        "name": "Live Casino Game Filter",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 1,
+          "total": 10
+        }
+      },
+      {
+        "id": "9612:1115",
+        "page": "Logos",
+        "name": "Logo since 1990",
+        "oldName": "Logo + Claim",
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 1,
+          "total": 1
+        }
+      },
+      {
+        "id": "12747:516",
+        "page": "Radio Buttons",
+        "name": "Radio Button with Text",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 12,
+          "total": 12
+        }
+      },
+      {
+        "id": "12772:1830",
+        "page": "Radio Buttons",
+        "name": "Radio Button with Text Dark",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 12,
+          "total": 12
+        }
+      },
+      {
+        "id": "12747:1115",
+        "page": "Radio Buttons",
+        "name": "Radio Buttons List",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 1,
+          "total": 1
+        }
+      },
+      {
+        "id": "12763:266",
+        "page": "Radio Buttons",
+        "name": "Radio Buttons List with Helper Text",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 1,
+          "total": 1
+        }
+      },
+      {
+        "id": "10424:12469",
+        "page": "Header",
+        "name": "Responsible Gaming Bar/Default - Responsible Gaming Bar - Desktop & Mobile",
+        "oldName": null,
+        "description": null,
+        "moved": null,
+        "propRenames": [],
+        "valueRenames": [],
+        "propsAdded": [],
+        "propsRemoved": [],
+        "valuesAdded": [],
+        "valuesRemoved": [],
+        "defaultsChanged": [],
+        "variantsAdded": 0,
+        "variantsRemoved": 0,
+        "visual": {
+          "changed": 1,
+          "total": 1
+        }
+      }
+    ]
+  },
+  "renames": {
+    "properties": [],
+    "values": []
+  },
+  "status": "in-review",
+  "statusInfo": {
+    "checkedAt": "2026-12-18T08:26:39.933Z",
+    "librarySnapshotAt": "2026-12-18T08:24:39.840Z",
+    "done": 0,
+    "total": 50,
+    "pendingCount": 50,
+    "pending": [
+      {
+        "kind": "component",
+        "id": "10172:12156",
+        "name": ".Alert Base/Medium"
+      },
+      {
+        "kind": "component",
+        "id": "10172:12172",
+        "name": ".Alert Base/Small"
+      },
+      {
+        "kind": "component",
+        "id": "10424:12500",
+        "name": ".Responsible Gaming Bar Base/Item Colored"
+      },
+      {
+        "kind": "component",
+        "id": "10424:12525",
+        "name": ".Responsible Gaming Bar Base/Item Neutral"
+      },
+      {
+        "kind": "component",
+        "id": "12637:2935",
+        "name": "Account Status Badge"
+      },
+      {
+        "kind": "component",
+        "id": "10172:12394",
+        "name": "Alerts Default (Inline)"
+      },
+      {
+        "kind": "component",
+        "id": "10167:1036",
+        "name": "Banner"
+      },
+      {
+        "kind": "component",
+        "id": "12637:2876",
+        "name": "Casino Badge"
+      },
+      {
+        "kind": "component",
+        "id": "12724:3820",
+        "name": "Checkbox bigger with text"
+      },
+      {
+        "kind": "component",
+        "id": "12769:990",
+        "name": "Checkbox bigger with text Dark"
+      },
+      {
+        "kind": "component",
+        "id": "12756:902",
+        "name": "Checkbox List Bigger"
+      },
+      {
+        "kind": "component",
+        "id": "12747:2383",
+        "name": "Checkbox List Default"
+      },
+      {
+        "kind": "component",
+        "id": "12769:1436",
+        "name": "Checkbox List Default Dark"
+      },
+      {
+        "kind": "component",
+        "id": "12756:1091",
+        "name": "Checkbox List Right"
+      },
+      {
+        "kind": "component",
+        "id": "12756:1275",
+        "name": "Checkbox List Right Bigger"
+      }
+    ],
+    "mergedAt": null
+  }
+}
