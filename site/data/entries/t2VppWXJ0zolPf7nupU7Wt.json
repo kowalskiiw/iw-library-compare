@@ -3,16 +3,16 @@
   "version": "v2026.12.18.34",
   "title": "CXI-2177-LR-11-12",
   "createdAt": "2026-12-18T08:26:39.925Z",
-  "updatedAt": "2026-12-18T08:26:39.925Z",
+  "updatedAt": "2026-12-18T12:17:44.812Z",
   "branch": {
     "url": "https://www.figma.com/design/e9id05pwA4x9x8DtJgwWXR/branch/t2VppWXJ0zolPf7nupU7Wt/IW-Design-Library",
     "key": "t2VppWXJ0zolPf7nupU7Wt",
     "fileName": "CXI-2177-LR-11-12",
-    "snapshotAt": "2026-12-18T08:26:15.949Z"
+    "snapshotAt": "2026-12-18T12:17:20.755Z"
   },
   "library": {
     "fileName": "IW Design Library",
-    "snapshotAt": "2026-12-18T08:24:39.840Z"
+    "snapshotAt": "2026-12-18T12:15:55.011Z"
   },
   "ticket": {
     "key": "CXI-2177",
@@ -177,7 +177,12 @@
         "visual": {
           "changed": 1,
           "total": 1
-        }
+        },
+        "appearance": [],
+        "appearanceUnexplained": 1,
+        "appearanceVariants": [
+          ".Alert Base/Medium"
+        ]
       },
       {
         "id": "10172:12172",
@@ -198,7 +203,12 @@
         "visual": {
           "changed": 1,
           "total": 1
-        }
+        },
+        "appearance": [],
+        "appearanceUnexplained": 1,
+        "appearanceVariants": [
+          ".Alert Base/Small"
+        ]
       },
       {
         "id": "10424:12500",
@@ -219,7 +229,85 @@
         "visual": {
           "changed": 4,
           "total": 4
-        }
+        },
+        "appearance": [
+          {
+            "layer": "(variant)",
+            "prop": "padding",
+            "from": "12 12 0 0",
+            "to": "0 0 0 0",
+            "variants": 4,
+            "total": 4,
+            "names": [
+              "No Link · Default",
+              "Link · Default",
+              "No Link · Hover",
+              "Link · Hover"
+            ]
+          },
+          {
+            "layer": "(variant)",
+            "prop": "size",
+            "from": "108x20",
+            "to": "84x20",
+            "variants": 4,
+            "total": 4,
+            "names": [
+              "No Link · Default",
+              "Link · Default",
+              "No Link · Hover",
+              "Link · Hover"
+            ]
+          },
+          {
+            "layer": "Text",
+            "prop": "size",
+            "from": "60x19",
+            "to": "60x16",
+            "variants": 4,
+            "total": 4,
+            "names": [
+              "No Link · Default",
+              "Link · Default",
+              "No Link · Hover",
+              "Link · Hover"
+            ]
+          },
+          {
+            "layer": "Text › Text",
+            "prop": "size",
+            "from": "60x19",
+            "to": "60x16",
+            "variants": 4,
+            "total": 4,
+            "names": [
+              "No Link · Default",
+              "Link · Default",
+              "No Link · Hover",
+              "Link · Hover"
+            ]
+          },
+          {
+            "layer": "Text › Text",
+            "prop": "text",
+            "from": "Roboto Medium · 12px · lh 19px · ls 0%",
+            "to": "Body/S/Medium",
+            "variants": 4,
+            "total": 4,
+            "names": [
+              "No Link · Default",
+              "Link · Default",
+              "No Link · Hover",
+              "Link · Hover"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "Type=No Link, State=Default",
+          "Type=Link, State=Default",
+          "Type=No Link, State=Hover",
+          "Type=Link, State=Hover"
+        ]
       },
       {
         "id": "10424:12525",
@@ -240,7 +328,85 @@
         "visual": {
           "changed": 4,
           "total": 4
-        }
+        },
+        "appearance": [
+          {
+            "layer": "(variant)",
+            "prop": "padding",
+            "from": "12 12 0 0",
+            "to": "0 0 0 0",
+            "variants": 4,
+            "total": 4,
+            "names": [
+              "No Link · Default",
+              "Link · Default",
+              "No Link · Hover",
+              "Link · Hover"
+            ]
+          },
+          {
+            "layer": "(variant)",
+            "prop": "size",
+            "from": "108x20",
+            "to": "84x20",
+            "variants": 4,
+            "total": 4,
+            "names": [
+              "No Link · Default",
+              "Link · Default",
+              "No Link · Hover",
+              "Link · Hover"
+            ]
+          },
+          {
+            "layer": "Text",
+            "prop": "size",
+            "from": "60x19",
+            "to": "60x16",
+            "variants": 4,
+            "total": 4,
+            "names": [
+              "No Link · Default",
+              "Link · Default",
+              "No Link · Hover",
+              "Link · Hover"
+            ]
+          },
+          {
+            "layer": "Text › Text",
+            "prop": "size",
+            "from": "60x19",
+            "to": "60x16",
+            "variants": 4,
+            "total": 4,
+            "names": [
+              "No Link · Default",
+              "Link · Default",
+              "No Link · Hover",
+              "Link · Hover"
+            ]
+          },
+          {
+            "layer": "Text › Text",
+            "prop": "text",
+            "from": "Roboto Medium · 12px · lh 19px · ls 0%",
+            "to": "Body/S/Medium",
+            "variants": 4,
+            "total": 4,
+            "names": [
+              "No Link · Default",
+              "Link · Default",
+              "No Link · Hover",
+              "Link · Hover"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "Type=No Link, State=Default",
+          "Type=Link, State=Default",
+          "Type=No Link, State=Hover",
+          "Type=Link, State=Hover"
+        ]
       },
       {
         "id": "12637:2935",
@@ -281,7 +447,39 @@
         "visual": {
           "changed": 4,
           "total": 16
-        }
+        },
+        "appearance": [
+          {
+            "layer": "Padding › ↳ alerts/checkmark-filled-1",
+            "prop": "instance",
+            "from": "alerts/warning-circle-filled",
+            "to": "alerts/checkmark-filled-1",
+            "variants": 2,
+            "total": 16,
+            "names": [
+              "Success · S · High",
+              "Success · S · Low"
+            ]
+          },
+          {
+            "layer": "Padding › ↳ alerts/warning-circle-filled",
+            "prop": "instance",
+            "from": "alerts/info-circle-filled",
+            "to": "alerts/warning-circle-filled",
+            "variants": 2,
+            "total": 16,
+            "names": [
+              "Information · M · High",
+              "Information · M · Low"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "Type=Information, Size=M, Emphasis=High",
+          "Type=Information, Size=M, Emphasis=Low",
+          "Type=Success, Size=S, Emphasis=High",
+          "Type=Success, Size=S, Emphasis=Low"
+        ]
       },
       {
         "id": "10167:1036",
@@ -302,7 +500,23 @@
         "visual": {
           "changed": 1,
           "total": 4
-        }
+        },
+        "appearance": [
+          {
+            "layer": "Container › ↳ alerts/warning-circle-filled",
+            "prop": "instance",
+            "from": "alerts/info-circle-filled",
+            "to": "alerts/warning-circle-filled",
+            "variants": 1,
+            "total": 4,
+            "names": [
+              "Information"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "Type=Information"
+        ]
       },
       {
         "id": "12637:2876",
@@ -323,7 +537,13 @@
         "visual": {
           "changed": 2,
           "total": 16
-        }
+        },
+        "appearance": [],
+        "appearanceUnexplained": 2,
+        "appearanceVariants": [
+          "Device=Desktop, Categories=Popular",
+          "Device=Mobile, Categories=Popular"
+        ]
       },
       {
         "id": "12724:3820",
@@ -344,7 +564,80 @@
         "visual": {
           "changed": 14,
           "total": 14
-        }
+        },
+        "appearance": [
+          {
+            "layer": "(variant)",
+            "prop": "layout",
+            "from": "HORIZONTAL MIN/CENTER HUG/HUG",
+            "to": "HORIZONTAL MIN/MIN FIXED/HUG",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Text",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 13,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus",
+              "Error selected focus"
+            ]
+          },
+          {
+            "layer": "Text",
+            "prop": "layout",
+            "from": "FIXED/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 14,
+            "names": [
+              "Intermediate disabled"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "State=Unselected",
+          "State=Selected",
+          "State=Intermediate",
+          "State=Unselected focus",
+          "State=Unselected disabled",
+          "State=Selected disabled",
+          "State=Intermediate disabled",
+          "State=Error",
+          "State=Error selected",
+          "State=Error intermediate",
+          "State=Selected focus",
+          "State=Intermediate focus",
+          "State=Error selected focus",
+          "State=Error intermediate focus"
+        ]
       },
       {
         "id": "12769:990",
@@ -365,7 +658,69 @@
         "visual": {
           "changed": 14,
           "total": 14
-        }
+        },
+        "appearance": [
+          {
+            "layer": "(variant)",
+            "prop": "layout",
+            "from": "HORIZONTAL MIN/CENTER HUG/HUG",
+            "to": "HORIZONTAL MIN/MIN FIXED/HUG",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Text",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "State=Unselected",
+          "State=Selected",
+          "State=Intermediate",
+          "State=Unselected focus",
+          "State=Unselected disabled",
+          "State=Selected disabled",
+          "State=Intermediate disabled",
+          "State=Error",
+          "State=Error selected",
+          "State=Error intermediate",
+          "State=Selected focus",
+          "State=Intermediate focus",
+          "State=Error selected focus",
+          "State=Error intermediate focus"
+        ]
       },
       {
         "id": "12756:902",
@@ -386,7 +741,23 @@
         "visual": {
           "changed": 1,
           "total": 1
-        }
+        },
+        "appearance": [
+          {
+            "layer": "↳ (component)",
+            "prop": "size",
+            "from": "96x20",
+            "to": "100x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Bigger"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "Checkbox List Bigger"
+        ]
       },
       {
         "id": "12747:2383",
@@ -407,7 +778,23 @@
         "visual": {
           "changed": 1,
           "total": 1
-        }
+        },
+        "appearance": [
+          {
+            "layer": "↳ (component)",
+            "prop": "size",
+            "from": "90x20",
+            "to": "92x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Default"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "Checkbox List Default"
+        ]
       },
       {
         "id": "12769:1436",
@@ -428,7 +815,23 @@
         "visual": {
           "changed": 1,
           "total": 1
-        }
+        },
+        "appearance": [
+          {
+            "layer": "↳ (component)",
+            "prop": "size",
+            "from": "90x20",
+            "to": "92x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Default Dark"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "Checkbox List Default Dark"
+        ]
       },
       {
         "id": "12756:1091",
@@ -449,7 +852,188 @@
         "visual": {
           "changed": 1,
           "total": 1
-        }
+        },
+        "appearance": [
+          {
+            "layer": "Line",
+            "prop": "layout",
+            "from": "HORIZONTAL SPACE_BETWEEN/CENTER FILL/HUG",
+            "to": "HORIZONTAL MIN/MIN FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right"
+            ]
+          },
+          {
+            "layer": "Line › Left",
+            "prop": "layout",
+            "from": "HORIZONTAL MIN/CENTER HUG/HUG",
+            "to": "HORIZONTAL MIN/CENTER FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 1",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 2",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 3",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 4",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 5",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right"
+            ]
+          },
+          {
+            "layer": "Line",
+            "prop": "spacing",
+            "from": "131",
+            "to": "24",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right"
+            ]
+          },
+          {
+            "layer": "Line › Right",
+            "prop": "padding",
+            "from": "0 0 0 0",
+            "to": "0 0 1 1",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right"
+            ]
+          },
+          {
+            "layer": "Line › Left",
+            "prop": "size",
+            "from": "66x20",
+            "to": "210x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 1",
+            "prop": "size",
+            "from": "66x20",
+            "to": "210x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 2",
+            "prop": "size",
+            "from": "66x20",
+            "to": "210x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 3",
+            "prop": "size",
+            "from": "66x20",
+            "to": "210x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 4",
+            "prop": "size",
+            "from": "66x20",
+            "to": "210x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 5",
+            "prop": "size",
+            "from": "66x20",
+            "to": "210x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right"
+            ]
+          },
+          {
+            "layer": "Line › Right",
+            "prop": "size",
+            "from": "46x18",
+            "to": "46x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "Checkbox List Right"
+        ]
       },
       {
         "id": "12756:1275",
@@ -470,7 +1054,221 @@
         "visual": {
           "changed": 1,
           "total": 1
-        }
+        },
+        "appearance": [
+          {
+            "layer": "Line",
+            "prop": "layout",
+            "from": "HORIZONTAL SPACE_BETWEEN/CENTER FILL/HUG",
+            "to": "HORIZONTAL MIN/MIN FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger"
+            ]
+          },
+          {
+            "layer": "Line › Left",
+            "prop": "layout",
+            "from": "HORIZONTAL MIN/CENTER HUG/HUG",
+            "to": "HORIZONTAL MIN/CENTER FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 1",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 2",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 3",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 4",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 5",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger"
+            ]
+          },
+          {
+            "layer": "Line",
+            "prop": "spacing",
+            "from": "142",
+            "to": "24",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger"
+            ]
+          },
+          {
+            "layer": "Line › Right",
+            "prop": "spacing",
+            "from": "16",
+            "to": "12",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger"
+            ]
+          },
+          {
+            "layer": "(variant)",
+            "prop": "size",
+            "from": "280x216",
+            "to": "280x196",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger"
+            ]
+          },
+          {
+            "layer": "Line",
+            "prop": "size",
+            "from": "280x24",
+            "to": "280x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger"
+            ]
+          },
+          {
+            "layer": "Line › Left",
+            "prop": "size",
+            "from": "66x20",
+            "to": "204x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 1",
+            "prop": "size",
+            "from": "66x20",
+            "to": "204x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 2",
+            "prop": "size",
+            "from": "66x20",
+            "to": "204x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 3",
+            "prop": "size",
+            "from": "66x20",
+            "to": "204x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 4",
+            "prop": "size",
+            "from": "66x20",
+            "to": "204x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 5",
+            "prop": "size",
+            "from": "66x20",
+            "to": "204x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger"
+            ]
+          },
+          {
+            "layer": "Line › Right",
+            "prop": "size",
+            "from": "60x24",
+            "to": "52x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger"
+            ]
+          },
+          {
+            "layer": "Line › Right › ↳ alerts/info-circle-1",
+            "prop": "size",
+            "from": "24x24",
+            "to": "20x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "Checkbox List Right Bigger"
+        ]
       },
       {
         "id": "35465:96839",
@@ -491,7 +1289,221 @@
         "visual": {
           "changed": 1,
           "total": 1
-        }
+        },
+        "appearance": [
+          {
+            "layer": "Line",
+            "prop": "layout",
+            "from": "HORIZONTAL SPACE_BETWEEN/CENTER FILL/HUG",
+            "to": "HORIZONTAL MIN/MIN FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left",
+            "prop": "layout",
+            "from": "HORIZONTAL MIN/CENTER HUG/HUG",
+            "to": "HORIZONTAL MIN/CENTER FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 1",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 2",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 3",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 4",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 5",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger Dark"
+            ]
+          },
+          {
+            "layer": "Line",
+            "prop": "spacing",
+            "from": "142",
+            "to": "24",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger Dark"
+            ]
+          },
+          {
+            "layer": "Line › Right",
+            "prop": "spacing",
+            "from": "16",
+            "to": "12",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger Dark"
+            ]
+          },
+          {
+            "layer": "(variant)",
+            "prop": "size",
+            "from": "280x216",
+            "to": "280x196",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger Dark"
+            ]
+          },
+          {
+            "layer": "Line",
+            "prop": "size",
+            "from": "280x24",
+            "to": "280x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left",
+            "prop": "size",
+            "from": "66x20",
+            "to": "204x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 1",
+            "prop": "size",
+            "from": "66x20",
+            "to": "204x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 2",
+            "prop": "size",
+            "from": "66x20",
+            "to": "204x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 3",
+            "prop": "size",
+            "from": "66x20",
+            "to": "204x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 4",
+            "prop": "size",
+            "from": "66x20",
+            "to": "204x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 5",
+            "prop": "size",
+            "from": "66x20",
+            "to": "204x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger Dark"
+            ]
+          },
+          {
+            "layer": "Line › Right",
+            "prop": "size",
+            "from": "60x24",
+            "to": "52x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger Dark"
+            ]
+          },
+          {
+            "layer": "Line › Right › ↳ alerts/info-circle-1",
+            "prop": "size",
+            "from": "24x24",
+            "to": "20x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Bigger Dark"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "Checkbox List Right Bigger Dark"
+        ]
       },
       {
         "id": "35465:96796",
@@ -512,7 +1524,188 @@
         "visual": {
           "changed": 1,
           "total": 1
-        }
+        },
+        "appearance": [
+          {
+            "layer": "Line",
+            "prop": "layout",
+            "from": "HORIZONTAL SPACE_BETWEEN/CENTER FILL/HUG",
+            "to": "HORIZONTAL MIN/MIN FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left",
+            "prop": "layout",
+            "from": "HORIZONTAL MIN/CENTER HUG/HUG",
+            "to": "HORIZONTAL MIN/CENTER FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 1",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 2",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 3",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 4",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 5",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Dark"
+            ]
+          },
+          {
+            "layer": "Line",
+            "prop": "spacing",
+            "from": "131",
+            "to": "24",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Dark"
+            ]
+          },
+          {
+            "layer": "Line › Right",
+            "prop": "padding",
+            "from": "0 0 0 0",
+            "to": "0 0 1 1",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left",
+            "prop": "size",
+            "from": "66x20",
+            "to": "210x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 1",
+            "prop": "size",
+            "from": "66x20",
+            "to": "210x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 2",
+            "prop": "size",
+            "from": "66x20",
+            "to": "210x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 3",
+            "prop": "size",
+            "from": "66x20",
+            "to": "210x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 4",
+            "prop": "size",
+            "from": "66x20",
+            "to": "210x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Dark"
+            ]
+          },
+          {
+            "layer": "Line › Left › List item 5",
+            "prop": "size",
+            "from": "66x20",
+            "to": "210x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Dark"
+            ]
+          },
+          {
+            "layer": "Line › Right",
+            "prop": "size",
+            "from": "46x18",
+            "to": "46x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Checkbox List Right Dark"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "Checkbox List Right Dark"
+        ]
       },
       {
         "id": "12803:3575",
@@ -533,7 +1726,179 @@
         "visual": {
           "changed": 14,
           "total": 14
-        }
+        },
+        "appearance": [
+          {
+            "layer": "(variant)",
+            "prop": "layout",
+            "from": "HORIZONTAL MIN/CENTER HUG/HUG",
+            "to": "HORIZONTAL MIN/MIN FIXED/HUG",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Provider",
+            "prop": "layout",
+            "from": "HORIZONTAL MIN/CENTER FIXED/FIXED",
+            "to": "HORIZONTAL MIN/CENTER FIXED/HUG",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Text",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Checkbox",
+            "prop": "padding",
+            "from": "0 0 0 0",
+            "to": "0 0 2 2",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Provider",
+            "prop": "padding",
+            "from": "0 0 0 0",
+            "to": "0 0 2 2",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Checkbox",
+            "prop": "size",
+            "from": "16x16",
+            "to": "16x20",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Provider",
+            "prop": "size",
+            "from": "16x16",
+            "to": "16x20",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "State=Unselected",
+          "State=Selected",
+          "State=Intermediate",
+          "State=Unselected focus",
+          "State=Unselected disabled",
+          "State=Selected disabled",
+          "State=Intermediate disabled",
+          "State=Error",
+          "State=Error selected",
+          "State=Error intermediate",
+          "State=Selected focus",
+          "State=Intermediate focus",
+          "State=Error selected focus",
+          "State=Error intermediate focus"
+        ]
       },
       {
         "id": "14561:505",
@@ -554,7 +1919,190 @@
         "visual": {
           "changed": 14,
           "total": 14
-        }
+        },
+        "appearance": [
+          {
+            "layer": "(variant)",
+            "prop": "layout",
+            "from": "HORIZONTAL MIN/CENTER HUG/HUG",
+            "to": "HORIZONTAL MIN/MIN FIXED/HUG",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Text",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Checkbox",
+            "prop": "padding",
+            "from": "0 0 0 0",
+            "to": "0 0 2 2",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Provider",
+            "prop": "padding",
+            "from": "0 0 0 0",
+            "to": "0 0 2 2",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Checkbox",
+            "prop": "size",
+            "from": "16x16",
+            "to": "16x20",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Provider",
+            "prop": "size",
+            "from": "16x16",
+            "to": "16x20",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Provider",
+            "prop": "layout",
+            "from": "HORIZONTAL CENTER/CENTER FIXED/FIXED",
+            "to": "HORIZONTAL CENTER/CENTER FIXED/HUG",
+            "variants": 13,
+            "total": 14,
+            "names": [
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus",
+              "Error selected focus"
+            ]
+          },
+          {
+            "layer": "Provider",
+            "prop": "layout",
+            "from": "HORIZONTAL CENTER/CENTER FIXED/FIXED",
+            "to": "HORIZONTAL CENTER/CENTER HUG/HUG",
+            "variants": 1,
+            "total": 14,
+            "names": [
+              "Unselected"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "State=Unselected",
+          "State=Selected",
+          "State=Intermediate",
+          "State=Unselected focus",
+          "State=Unselected disabled",
+          "State=Selected disabled",
+          "State=Intermediate disabled",
+          "State=Error",
+          "State=Error selected",
+          "State=Error intermediate",
+          "State=Selected focus",
+          "State=Intermediate focus",
+          "State=Error selected focus",
+          "State=Error intermediate focus"
+        ]
       },
       {
         "id": "15061:201839",
@@ -575,7 +2123,179 @@
         "visual": {
           "changed": 14,
           "total": 14
-        }
+        },
+        "appearance": [
+          {
+            "layer": "(variant)",
+            "prop": "layout",
+            "from": "HORIZONTAL MIN/CENTER HUG/HUG",
+            "to": "HORIZONTAL MIN/MIN FIXED/HUG",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Sportsicon",
+            "prop": "layout",
+            "from": "HORIZONTAL MIN/CENTER FIXED/FIXED",
+            "to": "HORIZONTAL MIN/CENTER FIXED/HUG",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Text",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Checkbox",
+            "prop": "padding",
+            "from": "0 0 0 0",
+            "to": "0 0 2 2",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Sportsicon",
+            "prop": "padding",
+            "from": "0 0 0 0",
+            "to": "0 0 2 2",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Checkbox",
+            "prop": "size",
+            "from": "16x16",
+            "to": "16x20",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Sportsicon",
+            "prop": "size",
+            "from": "16x16",
+            "to": "16x20",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "State=Unselected",
+          "State=Selected",
+          "State=Intermediate",
+          "State=Unselected focus",
+          "State=Unselected disabled",
+          "State=Selected disabled",
+          "State=Intermediate disabled",
+          "State=Error",
+          "State=Error selected",
+          "State=Error intermediate",
+          "State=Selected focus",
+          "State=Intermediate focus",
+          "State=Error selected focus",
+          "State=Error intermediate focus"
+        ]
       },
       {
         "id": "15061:202106",
@@ -596,7 +2316,179 @@
         "visual": {
           "changed": 14,
           "total": 14
-        }
+        },
+        "appearance": [
+          {
+            "layer": "(variant)",
+            "prop": "layout",
+            "from": "HORIZONTAL MIN/CENTER HUG/HUG",
+            "to": "HORIZONTAL MIN/MIN FIXED/HUG",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Sportsicon",
+            "prop": "layout",
+            "from": "HORIZONTAL MIN/CENTER FIXED/FIXED",
+            "to": "HORIZONTAL MIN/CENTER FIXED/HUG",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Text",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Checkbox",
+            "prop": "padding",
+            "from": "0 0 0 0",
+            "to": "0 0 2 2",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Sportsicon",
+            "prop": "padding",
+            "from": "0 0 0 0",
+            "to": "0 0 2 2",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Checkbox",
+            "prop": "size",
+            "from": "16x16",
+            "to": "16x20",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Sportsicon",
+            "prop": "size",
+            "from": "16x16",
+            "to": "16x20",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "State=Unselected",
+          "State=Selected",
+          "State=Intermediate",
+          "State=Unselected focus",
+          "State=Unselected disabled",
+          "State=Selected disabled",
+          "State=Intermediate disabled",
+          "State=Error",
+          "State=Error selected",
+          "State=Error intermediate",
+          "State=Selected focus",
+          "State=Intermediate focus",
+          "State=Error selected focus",
+          "State=Error intermediate focus"
+        ]
       },
       {
         "id": "12769:871",
@@ -617,7 +2509,113 @@
         "visual": {
           "changed": 14,
           "total": 14
-        }
+        },
+        "appearance": [
+          {
+            "layer": "(variant)",
+            "prop": "layout",
+            "from": "HORIZONTAL MIN/CENTER HUG/HUG",
+            "to": "HORIZONTAL MIN/MIN FIXED/HUG",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Text",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Checkbox",
+            "prop": "padding",
+            "from": "0 0 0 0",
+            "to": "0 0 2 2",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          },
+          {
+            "layer": "Checkbox",
+            "prop": "size",
+            "from": "16x16",
+            "to": "16x20",
+            "variants": 14,
+            "total": 14,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Intermediate",
+              "Unselected focus",
+              "Unselected disabled",
+              "Selected disabled",
+              "Intermediate disabled",
+              "Error",
+              "Error selected",
+              "Error intermediate",
+              "Selected focus",
+              "Intermediate focus"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "State=Unselected",
+          "State=Selected",
+          "State=Intermediate",
+          "State=Unselected focus",
+          "State=Unselected disabled",
+          "State=Selected disabled",
+          "State=Intermediate disabled",
+          "State=Error",
+          "State=Error selected",
+          "State=Error intermediate",
+          "State=Selected focus",
+          "State=Intermediate focus",
+          "State=Error selected focus",
+          "State=Error intermediate focus"
+        ]
       },
       {
         "id": "8310:5712",
@@ -687,7 +2685,259 @@
         "visual": {
           "changed": 32,
           "total": 32
-        }
+        },
+        "appearance": [
+          {
+            "layer": "Vector",
+            "prop": "fill",
+            "from": "#FFFFFF",
+            "to": "Neutral/White Alpha/100 (#FFFFFF (10%))",
+            "variants": 20,
+            "total": 32,
+            "names": [
+              "Basketball",
+              "Biathlon",
+              "Cricket",
+              "Cross Country",
+              "Darts",
+              "Entertainment",
+              "eSoccer",
+              "Football",
+              "Formula 1",
+              "Futsal",
+              "Moto",
+              "Ski Alpine"
+            ]
+          },
+          {
+            "layer": "Vector",
+            "prop": "opacity",
+            "from": "8%",
+            "to": "100%",
+            "variants": 15,
+            "total": 32,
+            "names": [
+              "Basketball",
+              "Cricket",
+              "Darts",
+              "Entertainment",
+              "eSoccer",
+              "Football",
+              "Formula 1",
+              "Futsal",
+              "Moto",
+              "Snooker",
+              "Soccer",
+              "Table Tennis"
+            ]
+          },
+          {
+            "layer": "Vector",
+            "prop": "layer-added",
+            "from": "",
+            "to": "vector",
+            "variants": 11,
+            "total": 32,
+            "names": [
+              "Badminton",
+              "Baseball",
+              "Beachvolleyball",
+              "Curling",
+              "Fieldhockey",
+              "Football Australian Rules",
+              "Handball",
+              "Rugby",
+              "Swimming",
+              "Volleyball",
+              "Waterpolo"
+            ]
+          },
+          {
+            "layer": "Vector",
+            "prop": "layer-removed",
+            "from": "vector",
+            "to": "",
+            "variants": 11,
+            "total": 32,
+            "names": [
+              "Badminton",
+              "Baseball",
+              "Beachvolleyball",
+              "Curling",
+              "Fieldhockey",
+              "Football Australian Rules",
+              "Handball",
+              "Rugby",
+              "Swimming",
+              "Volleyball",
+              "Waterpolo"
+            ]
+          },
+          {
+            "layer": "(variant)",
+            "prop": "fill",
+            "from": "#006837",
+            "to": "Gamecards/Gras (#006837)",
+            "variants": 10,
+            "total": 32,
+            "names": [
+              "Badminton",
+              "Baseball",
+              "Cricket",
+              "Fieldhockey",
+              "Football",
+              "Football Australian Rules",
+              "Rugby",
+              "Snooker",
+              "Soccer",
+              "Tennis Grass Court"
+            ]
+          },
+          {
+            "layer": "(variant)",
+            "prop": "fill",
+            "from": "#005366",
+            "to": "Gamecards/Water (#005366)",
+            "variants": 8,
+            "total": 32,
+            "names": [
+              "Darts",
+              "Entertainment",
+              "eSoccer",
+              "Handball",
+              "Swimming",
+              "Table Tennis",
+              "Tennis Hard Court",
+              "Waterpolo"
+            ]
+          },
+          {
+            "layer": "(variant)",
+            "prop": "fill",
+            "from": "#9EB7C4",
+            "to": "Gamecards/Ice (#567A8D)",
+            "variants": 7,
+            "total": 32,
+            "names": [
+              "Biathlon",
+              "Cross Country",
+              "Curling",
+              "Icehockey",
+              "Ski Alpine",
+              "Ski Alpine Helmet",
+              "Skijumping"
+            ]
+          },
+          {
+            "layer": "Vector",
+            "prop": "opacity",
+            "from": "12%",
+            "to": "100%",
+            "variants": 6,
+            "total": 32,
+            "names": [
+              "Biathlon",
+              "Cross Country",
+              "Icehockey",
+              "Ski Alpine",
+              "Ski Alpine Helmet",
+              "Skijumping"
+            ]
+          },
+          {
+            "layer": "(variant)",
+            "prop": "fill",
+            "from": "#C88C67",
+            "to": "Gamecards/Plastic (#A6653C)",
+            "variants": 3,
+            "total": 32,
+            "names": [
+              "Basketball",
+              "Futsal",
+              "Volleyball"
+            ]
+          },
+          {
+            "layer": "(variant)",
+            "prop": "fill",
+            "from": "#DD753D",
+            "to": "Gamecards/Sand (#AF511F)",
+            "variants": 2,
+            "total": 32,
+            "names": [
+              "Beachvolleyball",
+              "Tennis Sand Court"
+            ]
+          },
+          {
+            "layer": "(variant)",
+            "prop": "fill",
+            "from": "#585F60",
+            "to": "Gamecards/Concrete (#585F60)",
+            "variants": 2,
+            "total": 32,
+            "names": [
+              "Formula 1",
+              "Moto"
+            ]
+          },
+          {
+            "layer": "Vector",
+            "prop": "fill",
+            "from": "—",
+            "to": "Neutral/White Alpha/100 (#FFFFFF (10%))",
+            "variants": 1,
+            "total": 32,
+            "names": [
+              "Icehockey"
+            ]
+          },
+          {
+            "layer": "Vector",
+            "prop": "stroke",
+            "from": "#FFFFFF, 1px",
+            "to": "Neutral/White Alpha/100 (#FFFFFF (10%)), 1px",
+            "variants": 1,
+            "total": 32,
+            "names": [
+              "Icehockey"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "Type of Sport=Badminton",
+          "Type of Sport=Baseball",
+          "Type of Sport=Basketball",
+          "Type of Sport=Beachvolleyball",
+          "Type of Sport=Biathlon",
+          "Type of Sport=Cricket",
+          "Type of Sport=Cross Country",
+          "Type of Sport=Curling",
+          "Type of Sport=Darts",
+          "Type of Sport=Icehockey",
+          "Type of Sport=Entertainment",
+          "Type of Sport=eSoccer",
+          "Type of Sport=Fieldhockey",
+          "Type of Sport=Football",
+          "Type of Sport=Football Australian Rules",
+          "Type of Sport=Formula 1",
+          "Type of Sport=Futsal",
+          "Type of Sport=Handball",
+          "Type of Sport=Moto",
+          "Type of Sport=Rugby",
+          "Type of Sport=Ski Alpine",
+          "Type of Sport=Ski Alpine Helmet",
+          "Type of Sport=Snooker",
+          "Type of Sport=Soccer",
+          "Type of Sport=Skijumping",
+          "Type of Sport=Swimming",
+          "Type of Sport=Table Tennis",
+          "Type of Sport=Tennis Sand Court",
+          "Type of Sport=Tennis Grass Court",
+          "Type of Sport=Tennis Hard Court",
+          "Type of Sport=Volleyball",
+          "Type of Sport=Waterpolo"
+        ]
       },
       {
         "id": "10424:11464",
@@ -708,7 +2958,294 @@
         "visual": {
           "changed": 5,
           "total": 6
-        }
+        },
+        "appearance": [
+          {
+            "layer": "Sportsbook Header › Container › Logo › ↳ Logo since 1990",
+            "prop": "instance",
+            "from": "(component)",
+            "to": "Logo since 1990",
+            "variants": 4,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024",
+              "Default · 1023 - 376",
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar",
+            "prop": "layout",
+            "from": "HORIZONTAL SPACE_BETWEEN/CENTER FILL/FIXED",
+            "to": "HORIZONTAL SPACE_BETWEEN/CENTER FILL/HUG",
+            "variants": 3,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024",
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container",
+            "prop": "spacing",
+            "from": "0",
+            "to": "24",
+            "variants": 3,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024",
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › Colored Items",
+            "prop": "padding",
+            "from": "12 12 0 0",
+            "to": "0 0 0 0",
+            "variants": 3,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024",
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › ↳ (component)",
+            "prop": "size",
+            "from": "103x20",
+            "to": "79x20",
+            "variants": 3,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024",
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › Colored Items",
+            "prop": "size",
+            "from": "108x20",
+            "to": "84x20",
+            "variants": 3,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024",
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › Logo › ↳ Logo since 1990",
+            "prop": "size",
+            "from": "116x19",
+            "to": "79.761x32",
+            "variants": 3,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376",
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › Logo",
+            "prop": "layout",
+            "from": "HORIZONTAL MIN/CENTER FIXED/FILL",
+            "to": "HORIZONTAL MIN/CENTER FILL/FILL",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar",
+            "prop": "padding",
+            "from": "2 2 6 6",
+            "to": "12 12 9 9",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › Non Colored Items",
+            "prop": "padding",
+            "from": "12 12 0 0",
+            "to": "0 0 0 0",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024",
+              "Default · 1023 - 376"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header",
+            "prop": "padding",
+            "from": "14 10 12 12",
+            "to": "10 10 12 12",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376",
+              "Scrolling · 1023 - 376"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header",
+            "prop": "padding",
+            "from": "20 14 12 12",
+            "to": "14 14 12 12",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › Non Colored Items",
+            "prop": "size",
+            "from": "212x20",
+            "to": "188x20",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024",
+              "Default · 1023 - 376"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container",
+            "prop": "size",
+            "from": "999x32",
+            "to": "1003x32",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376",
+              "Scrolling · 1023 - 376"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container",
+            "prop": "size",
+            "from": "341x32",
+            "to": "347x32",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › ↳ (component)",
+            "prop": "size",
+            "from": "188x32",
+            "to": "153x32",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › Logo",
+            "prop": "size",
+            "from": "165x32",
+            "to": "194x32",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar",
+            "prop": "padding",
+            "from": "2 2 6 6",
+            "to": "2 2 9 9",
+            "variants": 1,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header",
+            "prop": "padding",
+            "from": "20 14 32 32",
+            "to": "20 20 32 32",
+            "variants": 1,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container",
+            "prop": "size",
+            "from": "1019x20",
+            "to": "999x20",
+            "variants": 1,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container",
+            "prop": "size",
+            "from": "371x20",
+            "to": "351x20",
+            "variants": 1,
+            "total": 6,
+            "names": [
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › Logo",
+            "prop": "size",
+            "from": "251x67",
+            "to": "179x67",
+            "variants": 1,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › Logo › ↳ Logo since 1990",
+            "prop": "size",
+            "from": "239x67",
+            "to": "167x67",
+            "variants": 1,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "State=Default, Breakpoint=1920 - 1024",
+          "State=Default, Breakpoint=1023 - 376",
+          "State=Default, Breakpoint=375 - 360",
+          "State=Scrolling, Breakpoint=1023 - 376",
+          "State=Scrolling, Breakpoint=375 - 360"
+        ]
       },
       {
         "id": "27053:22174",
@@ -729,7 +3266,100 @@
         "visual": {
           "changed": 1,
           "total": 1
-        }
+        },
+        "appearance": [
+          {
+            "layer": "Sportsbook Header › Container › Logo",
+            "prop": "layout",
+            "from": "HORIZONTAL MIN/CENTER FIXED/FILL",
+            "to": "HORIZONTAL MIN/CENTER FILL/FILL",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header",
+            "prop": "padding",
+            "from": "20 14 12 12",
+            "to": "14 14 12 12",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › ↳ (component)",
+            "prop": "size",
+            "from": "103x20",
+            "to": "79x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container",
+            "prop": "size",
+            "from": "341x32",
+            "to": "347x32",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › ↳ (component)",
+            "prop": "size",
+            "from": "188x32",
+            "to": "153x32",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › Logo",
+            "prop": "size",
+            "from": "165x32",
+            "to": "194x32",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › Logo › ↳ Logo since 1990",
+            "prop": "size",
+            "from": "116x19",
+            "to": "79.761x32",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › Logo › ↳ Logo since 1990",
+            "prop": "instance",
+            "from": "(component)",
+            "to": "Logo since 1990",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "Header/Default - Header - Search"
+        ]
       },
       {
         "id": "27097:12591",
@@ -750,7 +3380,155 @@
         "visual": {
           "changed": 1,
           "total": 1
-        }
+        },
+        "appearance": [
+          {
+            "layer": "Responsible Gaming Bar",
+            "prop": "layout",
+            "from": "HORIZONTAL SPACE_BETWEEN/CENTER FILL/FIXED",
+            "to": "HORIZONTAL SPACE_BETWEEN/CENTER FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search - 1"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container",
+            "prop": "spacing",
+            "from": "0",
+            "to": "24",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search - 1"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar",
+            "prop": "padding",
+            "from": "2 2 6 6",
+            "to": "12 12 9 9",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search - 1"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › Colored Items",
+            "prop": "padding",
+            "from": "12 12 0 0",
+            "to": "0 0 0 0",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search - 1"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › Non Colored Items",
+            "prop": "padding",
+            "from": "12 12 0 0",
+            "to": "0 0 0 0",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search - 1"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header",
+            "prop": "padding",
+            "from": "20 14 12 12",
+            "to": "14 14 12 12",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search - 1"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container",
+            "prop": "size",
+            "from": "371x20",
+            "to": "351x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search - 1"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › ↳ (component)",
+            "prop": "size",
+            "from": "103x20",
+            "to": "79x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search - 1"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › Colored Items",
+            "prop": "size",
+            "from": "108x20",
+            "to": "84x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search - 1"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › Non Colored Items",
+            "prop": "size",
+            "from": "212x20",
+            "to": "188x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search - 1"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container",
+            "prop": "size",
+            "from": "341x32",
+            "to": "347x32",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search - 1"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › Logo › ↳ Logo since 1990",
+            "prop": "size",
+            "from": "116x19",
+            "to": "79.761x32",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search - 1"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › Logo › ↳ Logo since 1990",
+            "prop": "instance",
+            "from": "(component)",
+            "to": "Logo since 1990",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Header/Default - Header - Search - 1"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "Header/Default - Header - Search - 1"
+        ]
       },
       {
         "id": "10424:11791",
@@ -771,7 +3549,293 @@
         "visual": {
           "changed": 5,
           "total": 6
-        }
+        },
+        "appearance": [
+          {
+            "layer": "Live Header › Container › Logo › ↳ Logo since 1990",
+            "prop": "instance",
+            "from": "(component)",
+            "to": "Logo since 1990",
+            "variants": 4,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024",
+              "Default · 1023 - 376",
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar",
+            "prop": "layout",
+            "from": "HORIZONTAL SPACE_BETWEEN/CENTER FILL/FIXED",
+            "to": "HORIZONTAL SPACE_BETWEEN/CENTER FILL/HUG",
+            "variants": 3,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024",
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container",
+            "prop": "spacing",
+            "from": "0",
+            "to": "24",
+            "variants": 3,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024",
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar",
+            "prop": "padding",
+            "from": "2 2 6 6",
+            "to": "12 12 9 9",
+            "variants": 3,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024",
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Live Header › Container › Logo › ↳ Logo since 1990",
+            "prop": "size",
+            "from": "116x19",
+            "to": "79.761x32",
+            "variants": 3,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376",
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › ↳ (component)",
+            "prop": "size",
+            "from": "103x20",
+            "to": "79x20",
+            "variants": 3,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024",
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Live Header › Container › Logo",
+            "prop": "layout",
+            "from": "HORIZONTAL MIN/CENTER FIXED/FILL",
+            "to": "HORIZONTAL MIN/CENTER FILL/FILL",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Live Header",
+            "prop": "padding",
+            "from": "14 10 12 12",
+            "to": "10 10 12 12",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376",
+              "Scrolling · 1023 - 376"
+            ]
+          },
+          {
+            "layer": "Live Header",
+            "prop": "padding",
+            "from": "20 14 12 12",
+            "to": "14 14 12 12",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › Colored Items",
+            "prop": "padding",
+            "from": "12 12 0 0",
+            "to": "0 0 0 0",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › Non Colored Items",
+            "prop": "padding",
+            "from": "12 12 0 0",
+            "to": "0 0 0 0",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Live Header › Container",
+            "prop": "size",
+            "from": "999x32",
+            "to": "1003x32",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376",
+              "Scrolling · 1023 - 376"
+            ]
+          },
+          {
+            "layer": "Live Header › Container",
+            "prop": "size",
+            "from": "341x32",
+            "to": "347x32",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Live Header › Container › ↳ (component)",
+            "prop": "size",
+            "from": "188x32",
+            "to": "153x32",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Live Header › Container › Logo",
+            "prop": "size",
+            "from": "165x32",
+            "to": "194x32",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › Colored Items",
+            "prop": "size",
+            "from": "108x20",
+            "to": "84x20",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › Non Colored Items",
+            "prop": "size",
+            "from": "212x20",
+            "to": "188x20",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Live Header",
+            "prop": "padding",
+            "from": "20 14 32 32",
+            "to": "20 20 32 32",
+            "variants": 1,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024"
+            ]
+          },
+          {
+            "layer": "Live Header › Container › Logo",
+            "prop": "size",
+            "from": "251x67",
+            "to": "179x67",
+            "variants": 1,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024"
+            ]
+          },
+          {
+            "layer": "Live Header › Container › Logo › ↳ Logo since 1990",
+            "prop": "size",
+            "from": "239x67",
+            "to": "167x67",
+            "variants": 1,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container",
+            "prop": "size",
+            "from": "1019x20",
+            "to": "999x20",
+            "variants": 1,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container",
+            "prop": "size",
+            "from": "371x20",
+            "to": "351x20",
+            "variants": 1,
+            "total": 6,
+            "names": [
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › ↳ (component)",
+            "prop": "size",
+            "from": "108x20",
+            "to": "84x20",
+            "variants": 1,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "State=Default, Breakpoint=1920 - 1024",
+          "State=Default, Breakpoint=1023 - 376",
+          "State=Default, Breakpoint=375 - 360",
+          "State=Scrolling, Breakpoint=1023 - 376",
+          "State=Scrolling, Breakpoint=375 - 360"
+        ]
       },
       {
         "id": "10424:12186",
@@ -792,7 +3856,37 @@
         "visual": {
           "changed": 2,
           "total": 10
-        }
+        },
+        "appearance": [
+          {
+            "layer": "Container › Navigation › Logo",
+            "prop": "size",
+            "from": "239x67",
+            "to": "167x67",
+            "variants": 2,
+            "total": 10,
+            "names": [
+              "Default (Not registered) · 1920 - 1201",
+              "Logged in · 1920 - 1201"
+            ]
+          },
+          {
+            "layer": "Container › Navigation › Logo › ↳ Logo since 1990",
+            "prop": "size",
+            "from": "239x67",
+            "to": "167x67",
+            "variants": 2,
+            "total": 10,
+            "names": [
+              "Default (Not registered) · 1920 - 1201",
+              "Logged in · 1920 - 1201"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "User state=Default (Not registered), Breakpoint=1920 - 1201",
+          "User state=Logged in, Breakpoint=1920 - 1201"
+        ]
       },
       {
         "id": "10424:11134",
@@ -813,7 +3907,303 @@
         "visual": {
           "changed": 5,
           "total": 6
-        }
+        },
+        "appearance": [
+          {
+            "layer": "Sportsbook Header › Container › Logo › ↳ Logo since 1990",
+            "prop": "instance",
+            "from": "(component)",
+            "to": "Logo since 1990",
+            "variants": 4,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024",
+              "Default · 1023 - 376",
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar",
+            "prop": "layout",
+            "from": "HORIZONTAL SPACE_BETWEEN/CENTER FILL/FIXED",
+            "to": "HORIZONTAL SPACE_BETWEEN/CENTER FILL/HUG",
+            "variants": 3,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024",
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container",
+            "prop": "spacing",
+            "from": "0",
+            "to": "24",
+            "variants": 3,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024",
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar",
+            "prop": "padding",
+            "from": "2 2 6 6",
+            "to": "12 12 9 9",
+            "variants": 3,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024",
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › ↳ (component)",
+            "prop": "size",
+            "from": "103x20",
+            "to": "79x20",
+            "variants": 3,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024",
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › Logo",
+            "prop": "layout",
+            "from": "HORIZONTAL MIN/CENTER FIXED/FILL",
+            "to": "HORIZONTAL MIN/CENTER FILL/FILL",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › Colored Items",
+            "prop": "padding",
+            "from": "12 12 0 0",
+            "to": "0 0 0 0",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › Non Colored Items",
+            "prop": "padding",
+            "from": "12 12 0 0",
+            "to": "0 0 0 0",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header",
+            "prop": "padding",
+            "from": "14 10 12 12",
+            "to": "10 10 12 12",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376",
+              "Scrolling · 1023 - 376"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header",
+            "prop": "padding",
+            "from": "20 14 12 12",
+            "to": "14 14 12 12",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › Colored Items",
+            "prop": "size",
+            "from": "108x20",
+            "to": "84x20",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › Non Colored Items",
+            "prop": "size",
+            "from": "212x20",
+            "to": "188x20",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376",
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container",
+            "prop": "size",
+            "from": "999x32",
+            "to": "1003x32",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376",
+              "Scrolling · 1023 - 376"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container",
+            "prop": "size",
+            "from": "341x32",
+            "to": "347x32",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › ↳ (component)",
+            "prop": "size",
+            "from": "188x32",
+            "to": "153x32",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › Logo",
+            "prop": "size",
+            "from": "165x32",
+            "to": "194x32",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › Logo › ↳ Logo since 1990",
+            "prop": "size",
+            "from": "116x19",
+            "to": "79.761x32",
+            "variants": 2,
+            "total": 6,
+            "names": [
+              "Default · 375 - 360",
+              "Scrolling · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header",
+            "prop": "padding",
+            "from": "20 14 32 32",
+            "to": "20 20 32 32",
+            "variants": 1,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container",
+            "prop": "size",
+            "from": "1019x20",
+            "to": "999x20",
+            "variants": 1,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container",
+            "prop": "size",
+            "from": "371x20",
+            "to": "351x20",
+            "variants": 1,
+            "total": 6,
+            "names": [
+              "Default · 375 - 360"
+            ]
+          },
+          {
+            "layer": "Responsible Gaming Bar › Container › ↳ (component)",
+            "prop": "size",
+            "from": "108x20",
+            "to": "84x20",
+            "variants": 1,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › Logo",
+            "prop": "size",
+            "from": "251x67",
+            "to": "179x67",
+            "variants": 1,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › Logo › ↳ Logo since 1990",
+            "prop": "size",
+            "from": "239x67",
+            "to": "167x67",
+            "variants": 1,
+            "total": 6,
+            "names": [
+              "Default · 1920 - 1024"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › Logo › ↳ Logo since 1990",
+            "prop": "size",
+            "from": "116x19",
+            "to": "80x32",
+            "variants": 1,
+            "total": 6,
+            "names": [
+              "Default · 1023 - 376"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "State=Default, Breakpoint=1920 - 1024",
+          "State=Default, Breakpoint=1023 - 376",
+          "State=Scrolling, Breakpoint=1023 - 376",
+          "State=Default, Breakpoint=375 - 360",
+          "State=Scrolling, Breakpoint=375 - 360"
+        ]
       },
       {
         "id": "19073:4579",
@@ -834,7 +4224,53 @@
         "visual": {
           "changed": 3,
           "total": 6
-        }
+        },
+        "appearance": [
+          {
+            "layer": "Sportsbook Header",
+            "prop": "padding",
+            "from": "20 14 32 32",
+            "to": "20 20 32 32",
+            "variants": 3,
+            "total": 6,
+            "names": [
+              "Desktop · No · Logo only",
+              "Desktop · Yes · Logo + Text + Icons",
+              "Desktop · Yes · Logo + Icons"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › Logo",
+            "prop": "size",
+            "from": "251x67",
+            "to": "179x67",
+            "variants": 3,
+            "total": 6,
+            "names": [
+              "Desktop · No · Logo only",
+              "Desktop · Yes · Logo + Text + Icons",
+              "Desktop · Yes · Logo + Icons"
+            ]
+          },
+          {
+            "layer": "Sportsbook Header › Container › Logo › ↳ Logo since 1990",
+            "prop": "size",
+            "from": "239x67",
+            "to": "167x67",
+            "variants": 3,
+            "total": 6,
+            "names": [
+              "Desktop · No · Logo only",
+              "Desktop · Yes · Logo + Text + Icons",
+              "Desktop · Yes · Logo + Icons"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "Device=Desktop, Closeable=No, Elements=Logo only",
+          "Device=Desktop, Closeable=Yes, Elements=Logo + Text + Icons",
+          "Device=Desktop, Closeable=Yes, Elements=Logo + Icons"
+        ]
       },
       {
         "id": "14628:56625",
@@ -855,7 +4291,23 @@
         "visual": {
           "changed": 1,
           "total": 10
-        }
+        },
+        "appearance": [
+          {
+            "layer": "Content container › Checkboxes › Row 2 › ↳ (component)",
+            "prop": "size",
+            "from": "98x20",
+            "to": "150x20",
+            "variants": 1,
+            "total": 10,
+            "names": [
+              "Mobile · Open + Checkboxes · Live Casino"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "Device=Mobile, Status=Open + Checkboxes, Type of Casino=Live Casino"
+        ]
       },
       {
         "id": "9612:1115",
@@ -876,7 +4328,12 @@
         "visual": {
           "changed": 1,
           "total": 1
-        }
+        },
+        "appearance": [],
+        "appearanceUnexplained": 1,
+        "appearanceVariants": [
+          "Logo since 1990"
+        ]
       },
       {
         "id": "12747:516",
@@ -897,7 +4354,111 @@
         "visual": {
           "changed": 12,
           "total": 12
-        }
+        },
+        "appearance": [
+          {
+            "layer": "(variant)",
+            "prop": "layout",
+            "from": "HORIZONTAL MIN/CENTER HUG/HUG",
+            "to": "HORIZONTAL MIN/MIN FIXED/HUG",
+            "variants": 12,
+            "total": 12,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Unselected disabled",
+              "Selected disabled",
+              "Unselected error",
+              "Selected error",
+              "Unselected focus",
+              "Selected focus",
+              "Unselected disabled focus",
+              "Selected disabled focus",
+              "Unselected error focus",
+              "Selected error focus"
+            ]
+          },
+          {
+            "layer": "Sample text",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 12,
+            "total": 12,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Unselected disabled",
+              "Selected disabled",
+              "Unselected error",
+              "Selected error",
+              "Unselected focus",
+              "Selected focus",
+              "Unselected disabled focus",
+              "Selected disabled focus",
+              "Unselected error focus",
+              "Selected error focus"
+            ]
+          },
+          {
+            "layer": "Container",
+            "prop": "padding",
+            "from": "0 0 0 0",
+            "to": "0 0 2 2",
+            "variants": 12,
+            "total": 12,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Unselected disabled",
+              "Selected disabled",
+              "Unselected error",
+              "Selected error",
+              "Unselected focus",
+              "Selected focus",
+              "Unselected disabled focus",
+              "Selected disabled focus",
+              "Unselected error focus",
+              "Selected error focus"
+            ]
+          },
+          {
+            "layer": "Container",
+            "prop": "size",
+            "from": "16x16",
+            "to": "16x20",
+            "variants": 12,
+            "total": 12,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Unselected disabled",
+              "Selected disabled",
+              "Unselected error",
+              "Selected error",
+              "Unselected focus",
+              "Selected focus",
+              "Unselected disabled focus",
+              "Selected disabled focus",
+              "Unselected error focus",
+              "Selected error focus"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "State=Unselected",
+          "State=Selected",
+          "State=Unselected disabled",
+          "State=Selected disabled",
+          "State=Unselected error",
+          "State=Selected error",
+          "State=Unselected focus",
+          "State=Selected focus",
+          "State=Unselected disabled focus",
+          "State=Selected disabled focus",
+          "State=Unselected error focus",
+          "State=Selected error focus"
+        ]
       },
       {
         "id": "12772:1830",
@@ -918,7 +4479,111 @@
         "visual": {
           "changed": 12,
           "total": 12
-        }
+        },
+        "appearance": [
+          {
+            "layer": "(variant)",
+            "prop": "layout",
+            "from": "HORIZONTAL MIN/CENTER HUG/HUG",
+            "to": "HORIZONTAL MIN/MIN FIXED/HUG",
+            "variants": 12,
+            "total": 12,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Unselected disabled",
+              "Selected disabled",
+              "Unselected error",
+              "Selected error",
+              "Unselected focus",
+              "Selected focus",
+              "Unselected disabled focus",
+              "Selected disabled focus",
+              "Unselected error focus",
+              "Selected error focus"
+            ]
+          },
+          {
+            "layer": "Sample text",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 12,
+            "total": 12,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Unselected disabled",
+              "Selected disabled",
+              "Unselected error",
+              "Selected error",
+              "Unselected focus",
+              "Selected focus",
+              "Unselected disabled focus",
+              "Selected disabled focus",
+              "Unselected error focus",
+              "Selected error focus"
+            ]
+          },
+          {
+            "layer": "Container",
+            "prop": "padding",
+            "from": "0 0 0 0",
+            "to": "0 0 2 2",
+            "variants": 12,
+            "total": 12,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Unselected disabled",
+              "Selected disabled",
+              "Unselected error",
+              "Selected error",
+              "Unselected focus",
+              "Selected focus",
+              "Unselected disabled focus",
+              "Selected disabled focus",
+              "Unselected error focus",
+              "Selected error focus"
+            ]
+          },
+          {
+            "layer": "Container",
+            "prop": "size",
+            "from": "16x16",
+            "to": "16x20",
+            "variants": 12,
+            "total": 12,
+            "names": [
+              "Unselected",
+              "Selected",
+              "Unselected disabled",
+              "Selected disabled",
+              "Unselected error",
+              "Selected error",
+              "Unselected focus",
+              "Selected focus",
+              "Unselected disabled focus",
+              "Selected disabled focus",
+              "Unselected error focus",
+              "Selected error focus"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "State=Unselected",
+          "State=Selected",
+          "State=Unselected disabled",
+          "State=Selected disabled",
+          "State=Unselected error",
+          "State=Selected error",
+          "State=Unselected focus",
+          "State=Selected focus",
+          "State=Unselected disabled focus",
+          "State=Selected disabled focus",
+          "State=Unselected error focus",
+          "State=Selected error focus"
+        ]
       },
       {
         "id": "12747:1115",
@@ -939,7 +4604,23 @@
         "visual": {
           "changed": 1,
           "total": 1
-        }
+        },
+        "appearance": [
+          {
+            "layer": "↳ (component)",
+            "prop": "size",
+            "from": "90x20",
+            "to": "102x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Radio Buttons List"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "Radio Buttons List"
+        ]
       },
       {
         "id": "12763:266",
@@ -960,7 +4641,78 @@
         "visual": {
           "changed": 1,
           "total": 1
-        }
+        },
+        "appearance": [
+          {
+            "layer": "Line › Helper Text › This is a helper text",
+            "prop": "layout",
+            "from": "HUG/HUG",
+            "to": "FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Radio Buttons List with Helper Text"
+            ]
+          },
+          {
+            "layer": "Line › Radio Button Line",
+            "prop": "layout",
+            "from": "VERTICAL MIN/MIN FIXED/HUG",
+            "to": "VERTICAL MIN/MIN FILL/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Radio Buttons List with Helper Text"
+            ]
+          },
+          {
+            "layer": "Line › Helper Text",
+            "prop": "padding",
+            "from": "28 0 0 0",
+            "to": "24 0 0 0",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Radio Buttons List with Helper Text"
+            ]
+          },
+          {
+            "layer": "Line › Helper Text › This is a helper text",
+            "prop": "size",
+            "from": "104x16",
+            "to": "173x16",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Radio Buttons List with Helper Text"
+            ]
+          },
+          {
+            "layer": "Line › Radio Button Line",
+            "prop": "size",
+            "from": "102x20",
+            "to": "197x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Radio Buttons List with Helper Text"
+            ]
+          },
+          {
+            "layer": "Line › Radio Button Line › ↳ (component)",
+            "prop": "size",
+            "from": "193x20",
+            "to": "197x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Radio Buttons List with Helper Text"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "Radio Buttons List with Helper Text"
+        ]
       },
       {
         "id": "10424:12469",
@@ -981,7 +4733,133 @@
         "visual": {
           "changed": 1,
           "total": 1
-        }
+        },
+        "appearance": [
+          {
+            "layer": "(variant)",
+            "prop": "layout",
+            "from": "HORIZONTAL SPACE_BETWEEN/CENTER FIXED/FIXED",
+            "to": "HORIZONTAL SPACE_BETWEEN/CENTER FIXED/HUG",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Responsible Gaming Bar/Default - Responsible Gaming Bar - Desktop & Mobile"
+            ]
+          },
+          {
+            "layer": "Container",
+            "prop": "spacing",
+            "from": "0",
+            "to": "24",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Responsible Gaming Bar/Default - Responsible Gaming Bar - Desktop & Mobile"
+            ]
+          },
+          {
+            "layer": "(variant)",
+            "prop": "padding",
+            "from": "2 2 6 6",
+            "to": "12 12 9 9",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Responsible Gaming Bar/Default - Responsible Gaming Bar - Desktop & Mobile"
+            ]
+          },
+          {
+            "layer": "Container",
+            "prop": "size",
+            "from": "1276x20",
+            "to": "1256x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Responsible Gaming Bar/Default - Responsible Gaming Bar - Desktop & Mobile"
+            ]
+          },
+          {
+            "layer": "Container › ↳ (component)",
+            "prop": "size",
+            "from": "103x20",
+            "to": "79x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Responsible Gaming Bar/Default - Responsible Gaming Bar - Desktop & Mobile"
+            ]
+          },
+          {
+            "layer": "Container › ↳ (component)",
+            "prop": "size",
+            "from": "212x20",
+            "to": "188x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Responsible Gaming Bar/Default - Responsible Gaming Bar - Desktop & Mobile"
+            ]
+          },
+          {
+            "layer": "Container › ↳ (component)",
+            "prop": "size",
+            "from": "106x20",
+            "to": "82x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Responsible Gaming Bar/Default - Responsible Gaming Bar - Desktop & Mobile"
+            ]
+          },
+          {
+            "layer": "Container › ↳ (component)",
+            "prop": "size",
+            "from": "96x20",
+            "to": "72x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Responsible Gaming Bar/Default - Responsible Gaming Bar - Desktop & Mobile"
+            ]
+          },
+          {
+            "layer": "Container › ↳ (component)",
+            "prop": "size",
+            "from": "192x20",
+            "to": "168x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Responsible Gaming Bar/Default - Responsible Gaming Bar - Desktop & Mobile"
+            ]
+          },
+          {
+            "layer": "Container › ↳ (component)",
+            "prop": "size",
+            "from": "122x20",
+            "to": "98x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Responsible Gaming Bar/Default - Responsible Gaming Bar - Desktop & Mobile"
+            ]
+          },
+          {
+            "layer": "Container › ↳ (component)",
+            "prop": "size",
+            "from": "171x20",
+            "to": "147x20",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              "Responsible Gaming Bar/Default - Responsible Gaming Bar - Desktop & Mobile"
+            ]
+          }
+        ],
+        "appearanceVariants": [
+          "Responsible Gaming Bar/Default - Responsible Gaming Bar - Desktop & Mobile"
+        ]
       }
     ]
   },
@@ -991,7 +4869,7 @@
   },
   "status": "in-review",
   "statusInfo": {
-    "checkedAt": "2026-12-18T12:16:19.352Z",
+    "checkedAt": "2026-12-18T12:17:44.812Z",
     "librarySnapshotAt": "2026-12-18T12:15:55.011Z",
     "done": 0,
     "total": 50,
