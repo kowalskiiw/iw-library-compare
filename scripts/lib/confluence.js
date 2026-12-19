@@ -3,7 +3,7 @@
 
 import {
   libLink, addedLink, removedLink, libraryUrl, describeComponent, describeStyle, describeVariable, changeBadge,
-  groupByPage, headlineText, guidance, limitList, SCOPE_TEXT, linkNote, statusLines, isMerged,
+  groupByPage, describeShared, SHARED_TITLE, headlineText, guidance, limitList, SCOPE_TEXT, linkNote, statusLines, isMerged,
 } from '../../site/assets/describe.js';
 
 const esc = (s) =>
@@ -134,6 +134,14 @@ export function buildStorage(entry, { siteUrl } = {}) {
   if (comps.changed.length) {
     out.push(h(2, 'Changes per component'));
     out.push(`<p>Names are the new names from the branch. ${esc(linkNote(entry))} “Was” shows the old name when the component was renamed.</p>`);
+    if (entry.sharedAppearance && entry.sharedAppearance.length) {
+      out.push(h(3, `${SHARED_TITLE} (${entry.sharedAppearance.length})`));
+      out.push('<p>The same change in three or more components. It is not repeated in the components below.</p>');
+      out.push(table(['Change', 'Components'], entry.sharedAppearance.map((s) => {
+        const list = ul(s.components.map((x) => link(libLink(entry, x.id), x.name) + (x.total > 1 ? ` · ${x.variants} of ${x.total} variants` : '')));
+        return [lines([describeShared(s)]), macro('expand', list, { title: `${s.components.length} components` })];
+      })));
+    }
     for (const grp of groupByPage(comps.changed)) {
       out.push(h(3, `${grp.page} (${grp.items.length})`));
       out.push(table(['Component', 'Was', 'Changes'], grp.items.map((c) => {

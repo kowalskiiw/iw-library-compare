@@ -69,7 +69,24 @@ function refLabel(snap, tok) {
   return tok;
 }
 const refs = (snap, s) => s.split('+').map((t) => refLabel(snap, t)).join(' + ');
-const compName = (snap, id) => (((snap.components || {})[id] || {}).n) || '(component)';
+// An instance points at its main component — which is very often ONE VARIANT of a component set, not the
+// set itself. So the name is looked up by component id first, then by variant id (→ the set's name).
+const VARIANT_INDEX = new WeakMap();
+function variantOwner(snap, id) {
+  let idx = VARIANT_INDEX.get(snap);
+  if (!idx) {
+    idx = new Map();
+    for (const c of Object.values(snap.components || {})) for (const v of c.vs || []) idx.set(v[0], { n: c.n, v: v[1] });
+    VARIANT_INDEX.set(snap, idx);
+  }
+  return idx.get(id);
+}
+const variantLabel = (snap, id) => { const o = variantOwner(snap, id); return o ? shortVariantName(o.v) : ''; };
+const shortVariantName = (name) => String(name).split(',').map((p) => p.slice(p.indexOf('=') + 1).trim()).filter(Boolean).join(' · ');
+// `fallback` = name of the instance layer itself, used when the main component is not in this file
+// (a component from another library) — better than printing a placeholder.
+const compName = (snap, id, fallback) =>
+  (((snap.components || {})[id] || {}).n) || (variantOwner(snap, id) || {}).n || fallback || 'external component';
 
 function valueLabel(prop, raw, snap) {
   if (raw === '' || raw === undefined) return '—';
@@ -106,7 +123,7 @@ function layerPath(list, i, snap) {
   const parts = [];
   for (let k = i; k >= 0 && list[k].parent !== -1; k = list[k].parent) {
     const n = list[k];
-    parts.unshift(n.type === 'INSTANCE' ? '↳ ' + compName(snap, n.misc.c) : (n.name || n.type.toLowerCase()));
+    parts.unshift(n.type === 'INSTANCE' ? '↳ ' + compName(snap, n.misc.c, n.name) : (n.name || n.type.toLowerCase()));
   }
   return parts.length ? parts.join(' › ') : '(variant)';
 }
@@ -120,7 +137,16 @@ function miscChanges(an, bn, L, B) {
     if (x === y) continue;
     if (k === 'opacity') out.push({ prop: 'opacity', from: x === undefined ? '100%' : Math.round(parseFloat(x) * 100) + '%', to: y === undefined ? '100%' : Math.round(parseFloat(y) * 100) + '%' });
     else if (k === 'hidden') out.push({ prop: 'visibility', from: x ? 'Hidden' : 'Visible', to: y ? 'Hidden' : 'Visible' });
-    else if (k === 'c') out.push({ prop: 'instance', from: x ? compName(L, x) : '—', to: y ? compName(B, y) : '—' });
+    else if (k === 'c') {
+      let from = x ? compName(L, x, an.name) : '—';
+      let to = y ? compName(B, y, bn.name) : '—';
+      // switching to another variant of the same component set: say which variant
+      if (from === to && x && y) {
+        const vx = variantLabel(L, x); const vy = variantLabel(B, y);
+        if (vx || vy) { from = vx ? `${from} (${vx})` : from; to = vy ? `${to} (${vy})` : to; }
+      }
+      out.push({ prop: 'instance', from, to });
+    }
     else if (k.startsWith('b:')) out.push({ prop: 'binding:' + k.slice(2), from: x ? variableLabel(L, x) : '—', to: y ? variableLabel(B, y) : '—' });
   }
   return out;
@@ -141,6 +167,32 @@ function isGraphic(list, i) {
   return hasVector;
 }
 
+
+// When a layer gets taller because its padding changed, or a parent grows because its child did, the new
+// size is a consequence, not news. Size lines are only kept when nothing around them explains them:
+//   · the same layer also changed layout / padding / spacing / text / content / instance / graphic,
+//   · a layer below it changed in any other way, size included (the parent just follows),
+//   · a layer above it changed layout / padding / spacing (children follow Fill / Hug / padding).
+const SIZE_CAUSES = new Set(['layout', 'padding', 'spacing', 'text', 'content', 'instance', 'graphic', 'visibility', 'layer-added', 'layer-removed']);
+const PARENT_CAUSES = new Set(['layout', 'padding', 'spacing']);
+function dropFollowOnSizes(changes, list) {
+  const explained = new Set();
+  const ancestors = (i) => { const out = []; for (let k = list[i].parent; k >= 0; k = list[k].parent) out.push(k); return out; };
+  for (const c of changes) {
+    if (c._i === undefined || c._i < 0) continue;
+    if (c.prop === 'size') { ancestors(c._i).forEach((a) => explained.add(a)); continue; }   // a parent follows its resized child
+    if (!SIZE_CAUSES.has(c.prop)) continue;
+    explained.add(c._i);                                   // same layer
+    ancestors(c._i).forEach((a) => explained.add(a));      // layers above it follow
+    if (PARENT_CAUSES.has(c.prop)) {                       // layers below it follow
+      for (let k = c._i + 1; k < list.length; k++) if (ancestors(k).includes(c._i)) explained.add(k);
+    }
+  }
+  const out = changes.filter((c) => !(c.prop === 'size' && explained.has(c._i)));
+  out.forEach((c) => { delete c._i; });
+  return out;
+}
+
 // All differences between one variant in the library and the same variant in the branch.
 // Returns null when the layers can't be matched up (most ids differ), so we don't print noise.
 function diffVariantDetails(aRaw, bRaw, L, B) {
@@ -157,7 +209,7 @@ function diffVariantDetails(aRaw, bRaw, L, B) {
     matched++;
     const an = A[ai];
     const layer = layerPath(Bn, bi, B);
-    if (bn.parent !== -1 && bn.type !== 'INSTANCE' && an.name !== bn.name) changes.push({ layer, prop: 'name', from: an.name || '—', to: bn.name || '—' });
+    if (bn.parent !== -1 && bn.type !== 'INSTANCE' && an.name !== bn.name) changes.push({ _i: bi, layer, prop: 'name', from: an.name || '—', to: bn.name || '—' });
     for (const [prop] of NODE_PROPS) {
       const rawDiffers = an.p[prop] !== bn.p[prop];
       // same style/variable id on both sides, but its value (hex, font size, …) changed
@@ -166,10 +218,10 @@ function diffVariantDetails(aRaw, bRaw, L, B) {
         let from = valueLabel(prop, an.p[prop], L);
         const to = valueLabel(prop, bn.p[prop], B);
         if (from === to) from = `${from} (other)`;   // two different styles with the same name and value
-        changes.push({ layer, prop, from, to });
+        changes.push({ _i: bi, layer, prop, from, to });
       }
     }
-    miscChanges(an, bn, L, B).forEach((m) => changes.push({ layer, ...m }));
+    miscChanges(an, bn, L, B).forEach((m) => changes.push({ _i: bi, layer, ...m }));
   });
 
   const total = Math.max(A.length, Bn.length);
@@ -199,13 +251,16 @@ function diffVariantDetails(aRaw, bRaw, L, B) {
     const bi = addedTop.find((x) => !usedAdded.has(x) && Bn[Bn[x].parent].id === parentId && isGraphic(Bn, x));
     if (bi === undefined) continue;
     usedAdded.add(bi); usedRemoved.add(ri);
-    changes.push({ layer: layerPath(Bn, Bn[bi].parent, B), prop: 'graphic', from: A[ri].name || A[ri].type.toLowerCase(), to: Bn[bi].name || Bn[bi].type.toLowerCase() });
+    // names are only worth showing when they differ ("Vector → Vector" says nothing)
+    const gFrom = A[ri].name || A[ri].type.toLowerCase();
+    const gTo = Bn[bi].name || Bn[bi].type.toLowerCase();
+    changes.push({ _i: Bn[bi].parent, layer: layerPath(Bn, Bn[bi].parent, B), prop: 'graphic', from: gFrom === gTo ? '' : gFrom, to: gFrom === gTo ? '' : gTo });
   }
   addedTop.filter((x) => !usedAdded.has(x)).forEach((bi) =>
-    changes.push({ layer: layerPath(Bn, bi, B), prop: 'layer-added', from: '', to: Bn[bi].type.toLowerCase() }));
+    changes.push({ _i: bi, layer: layerPath(Bn, bi, B), prop: 'layer-added', from: '', to: Bn[bi].type.toLowerCase() }));
   removedTop.filter((x) => !usedRemoved.has(x)).forEach((ai) =>
-    changes.push({ layer: layerPath(A, ai, L), prop: 'layer-removed', from: A[ai].type.toLowerCase(), to: '' }));
-  return changes;
+    changes.push({ _i: bIdx.get(A[A[ai].parent].id), layer: layerPath(A, ai, L), prop: 'layer-removed', from: A[ai].type.toLowerCase(), to: '' }));
+  return dropFollowOnSizes(changes, Bn);
 }
 
 const shortVariant = (name) => parseVariantName(name).map(([, v]) => v).filter(Boolean).join(' · ') || name;
