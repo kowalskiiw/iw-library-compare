@@ -75,7 +75,54 @@ assert.deepEqual(t, ['layer-added', 'layer-removed'], 'text removed + icon added
 
 // 4
 const c = by.Checkboxes.appearance.map((x) => x.prop).sort();
-assert.ok(c.includes('layout') && c.includes('padding') && c.includes('size'), 'layout, padding and size lines: ' + c.join());
+assert.deepEqual(c, ['layout', 'padding'], 'the size of the label follows from the row layout/padding, so no size line: ' + c.join());
+
+
+// ── follow-on sizes, instance names, equal graphic names ─────────────────────
+const l2 = newSnap('library'); const b2 = newSnap('branch');
+// 5) a lone size change (nothing around it explains it) stays; a parent that follows its child goes
+const mk = (snap, h, o) => [['5:10', 'Device=Desktop', h, [
+  rec(snap, 'p:0', -1, { type: 'COMPONENT', size: o.root }),
+  rec(snap, 'p:1', 0, { name: 'Wrap', size: o.wrap }),
+  rec(snap, 'p:2', 1, { name: 'Icon', type: 'FRAME', size: o.icon }),
+  rec(snap, 'p:3', 0, { name: 'Other', size: o.other }),
+]]];
+l2.components['5:1'] = comp('Sizes', mk(l2, 'o', { root: '100x40', wrap: '100x20', icon: '20x20', other: '50x10' }));
+b2.components['5:1'] = comp('Sizes', mk(b2, 'n', { root: '100x40', wrap: '100x24', icon: '24x24', other: '50x10' }));
+// 6) instances: main component is a VARIANT of a set; another is a set; one is not in the file at all
+for (const sn of [l2, b2]) {
+  sn.components['6:1'] = { n: 'Logo set', d: '', pg: 'P', k: 'set', p: {}, vs: [['6:11', 'Size=S', 'x', []], ['6:12', 'Size=L', 'y', []]] };
+}
+const inst = (snap, h, c1, c2) => [['7:10', 'Device=Desktop', h, [
+  rec(snap, 'i:0', -1, { type: 'COMPONENT' }),
+  rec(snap, 'i:1', 0, { name: 'Brand', type: 'INSTANCE', misc: `c=${c1}` }),
+  rec(snap, 'i:2', 0, { name: 'Partner badge', type: 'INSTANCE', misc: `c=${c2}` }),
+]]];
+l2.components['7:1'] = comp('Instances', inst(l2, 'o', '6:11', '99:1'));
+b2.components['7:1'] = comp('Instances', inst(b2, 'n', '6:12', '99:2'));
+// 7) swapped graphic with equal layer names
+const gg = (snap, h, ids) => [['8:10', 'Device=Desktop', h, [
+  rec(snap, 'g:0', -1, { type: 'COMPONENT' }),
+  rec(snap, `g:${ids}`, 0, { name: 'Vector', type: 'VECTOR' }),
+]]];
+l2.components['8:1'] = comp('Same name', gg(l2, 'o', 1));
+b2.components['8:1'] = comp('Same name', gg(b2, 'n', 2));
+
+const diff2 = compareSnapshots(l2, b2);
+const by2 = Object.fromEntries(diff2.components.changed.map((x) => [x.name, x]));
+const sizeLayers = by2.Sizes.appearance.filter((x) => x.prop === 'size').map((x) => x.layer);
+assert.deepEqual(sizeLayers, ['Wrap › Icon'], 'the icon grew on its own; its parent just follows, root and Other did not change: ' + sizeLayers.join());
+const ins = by2.Instances.appearance;
+const brand = ins.find((x) => x.layer === 'Brand' || x.layer.endsWith('Brand'));
+const instLines = ins.filter((x) => x.prop === 'instance');
+assert.ok(instLines.some((x) => x.from === 'Logo set (S)' && x.to === 'Logo set (L)'), 'variant switch inside the same set names the variants: ' + JSON.stringify(instLines));
+assert.ok(instLines.some((x) => x.from === 'Partner badge' && x.to === 'Partner badge'), 'unknown components fall back to the layer name, never "(component)": ' + JSON.stringify(instLines));
+assert.ok(!JSON.stringify(ins).includes('(component)'));
+const gl = by2['Same name'].appearance;
+assert.equal(gl.length, 1);
+assert.deepEqual([gl[0].prop, gl[0].from, gl[0].to], ['graphic', '', '']);
+const gtext = describeComponent(by2['Same name']).lines.map((l) => l.map((t) => t.v).join(''));
+assert.ok(gtext.includes('Variant · Graphic replaced'), gtext.join(' | '));
 
 // Confluence uses the same wording
 const entry = buildEntry({ diff, library: lib, branch: br });
