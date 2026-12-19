@@ -26,7 +26,7 @@ const F = { ID: 0, PARENT: 1, NAME: 2, TYPE: 3, FILL: 4, STROKE: 5, RADIUS: 6, E
 const NODE_PROPS = [['fill', F.FILL], ['stroke', F.STROKE], ['radius', F.RADIUS], ['effect', F.EFFECT], ['layout', F.LAYOUT],
   ['spacing', F.SPACING], ['padding', F.PADDING], ['size', F.SIZE], ['text', F.TEXT], ['content', F.CONTENT]];
 const PROP_ORDER = ['name', 'fill', 'stroke', 'radius', 'effect', 'layout', 'spacing', 'padding', 'size', 'text', 'content',
-  'opacity', 'visibility', 'instance'];
+  'opacity', 'visibility', 'instance', 'graphic'];
 const MAX_APPEARANCE_LINES = 40;  // kept per component in the entry
 const MAX_NAMES_PER_LINE = 12;    // variant names kept per line
 
@@ -88,6 +88,20 @@ function valueLabel(prop, raw, snap) {
   }
 }
 
+
+// What a token resolves to, ignoring names: the same style id can point to a different color after the
+// style itself was edited (e.g. the blue style got a new hex value) — the layer then looks different
+// although it still uses the "same" style.
+function tokenValue(snap, tok) {
+  if (tok.startsWith('s=')) { const st = (snap.styles || {})[tok.slice(2)]; return st ? `${st.t}:${st.v}` : '?'; }
+  if (tok.startsWith('v=')) { const v = (snap.variables || {})[tok.slice(2)]; return v ? `${v.t}:${JSON.stringify(v.v || {})}` : '?'; }
+  return tok;
+}
+// Figma style ids look like "S:<hash>," (they end with a comma), variable ids like "VariableID:1:2".
+const resolvedSig = (snap, raw) => String(raw || '')
+  .replace(/s=S:[^,+;\s]*,/g, (t) => tokenValue(snap, t))
+  .replace(/v=VariableID:[^\s,+;]+/g, (t) => tokenValue(snap, t));
+
 function layerPath(list, i, snap) {
   const parts = [];
   for (let k = i; k >= 0 && list[k].parent !== -1; k = list[k].parent) {
@@ -112,6 +126,21 @@ function miscChanges(an, bn, L, B) {
   return out;
 }
 
+
+// A layer (and everything below it) that is only vector artwork: an imported SVG, an icon, a logo.
+const GRAPHIC_TYPES = new Set(['VECTOR', 'BOOLEAN_OPERATION', 'LINE', 'ELLIPSE', 'STAR', 'POLYGON', 'RECTANGLE', 'GROUP', 'FRAME']);
+function isGraphic(list, i) {
+  const keep = new Set([i]);
+  let hasVector = false;
+  for (let k = i; k < list.length; k++) {
+    if (!keep.has(list[k].parent) && k !== i) continue;
+    keep.add(k);
+    if (!GRAPHIC_TYPES.has(list[k].type)) return false;
+    if (list[k].type !== 'GROUP' && list[k].type !== 'FRAME') hasVector = true;
+  }
+  return hasVector;
+}
+
 // All differences between one variant in the library and the same variant in the branch.
 // Returns null when the layers can't be matched up (most ids differ), so we don't print noise.
 function diffVariantDetails(aRaw, bRaw, L, B) {
@@ -130,7 +159,10 @@ function diffVariantDetails(aRaw, bRaw, L, B) {
     const layer = layerPath(Bn, bi, B);
     if (bn.parent !== -1 && bn.type !== 'INSTANCE' && an.name !== bn.name) changes.push({ layer, prop: 'name', from: an.name || '—', to: bn.name || '—' });
     for (const [prop] of NODE_PROPS) {
-      if (an.p[prop] !== bn.p[prop]) {
+      const rawDiffers = an.p[prop] !== bn.p[prop];
+      // same style/variable id on both sides, but its value (hex, font size, …) changed
+      const valueDiffers = !rawDiffers && /[sv]=/.test(an.p[prop]) && resolvedSig(L, an.p[prop]) !== resolvedSig(B, bn.p[prop]);
+      if (rawDiffers || valueDiffers) {
         let from = valueLabel(prop, an.p[prop], L);
         const to = valueLabel(prop, bn.p[prop], B);
         if (from === to) from = `${from} (other)`;   // two different styles with the same name and value
@@ -144,16 +176,35 @@ function diffVariantDetails(aRaw, bRaw, L, B) {
   if (total > 4 && (total - matched) / total > 0.5) return null;
 
   // Layers added / removed — only the topmost of an added or removed subtree
+  const addedTop = [];
+  const removedTop = [];
   Bn.forEach((bn, bi) => {
     if (aIdx.has(bn.id) || bn.parent === -1) return;
     if (!aIdx.has(Bn[bn.parent].id)) return;
-    changes.push({ layer: layerPath(Bn, bi, B), prop: 'layer-added', from: '', to: bn.type.toLowerCase() });
+    addedTop.push(bi);
   });
   A.forEach((an, ai) => {
     if (bIdx.has(an.id) || an.parent === -1) return;
     if (!bIdx.has(A[an.parent].id)) return;
-    changes.push({ layer: layerPath(A, ai, L), prop: 'layer-removed', from: an.type.toLowerCase(), to: '' });
+    removedTop.push(ai);
   });
+
+  // A removed and an added pure-graphic layer (vectors, shapes, groups of them) under the same parent
+  // is a swapped SVG / icon / logo: one line "Graphic replaced" instead of "removed" + "added".
+  const usedAdded = new Set();
+  const usedRemoved = new Set();
+  for (const ri of removedTop) {
+    if (!isGraphic(A, ri)) continue;
+    const parentId = A[A[ri].parent].id;
+    const bi = addedTop.find((x) => !usedAdded.has(x) && Bn[Bn[x].parent].id === parentId && isGraphic(Bn, x));
+    if (bi === undefined) continue;
+    usedAdded.add(bi); usedRemoved.add(ri);
+    changes.push({ layer: layerPath(Bn, Bn[bi].parent, B), prop: 'graphic', from: A[ri].name || A[ri].type.toLowerCase(), to: Bn[bi].name || Bn[bi].type.toLowerCase() });
+  }
+  addedTop.filter((x) => !usedAdded.has(x)).forEach((bi) =>
+    changes.push({ layer: layerPath(Bn, bi, B), prop: 'layer-added', from: '', to: Bn[bi].type.toLowerCase() }));
+  removedTop.filter((x) => !usedRemoved.has(x)).forEach((ai) =>
+    changes.push({ layer: layerPath(A, ai, L), prop: 'layer-removed', from: A[ai].type.toLowerCase(), to: '' }));
   return changes;
 }
 
