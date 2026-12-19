@@ -4,7 +4,7 @@
 
 import {
   libLink, addedLink, removedLink, libraryUrl, describeComponent, describeStyle, describeVariable, changeBadge,
-  groupByPage, headlineText, guidance, limitList, SCOPE_TEXT, linkNote, statusLines, statusLabel, isMerged,
+  groupByPage, describeShared, SHARED_TITLE, headlineText, guidance, limitList, SCOPE_TEXT, linkNote, statusLines, statusLabel, isMerged,
 } from './describe.js';
 
 export const esc = (s) =>
@@ -106,11 +106,13 @@ function applyFilter(root) {
   const q = input.value.trim();
   const needle = q.toLowerCase();
   const filtering = needle.length > 0;
-  const groups = [...root.querySelectorAll('details.group')];
+  const groups = [...root.querySelectorAll('details.group:not(.shared)')];
+  const sharedBlock = root.querySelector('details.shared');
 
   // Remember which groups were open when the filtering starts; restore them when it ends.
   if (filtering && !root.dataset.filterActive) {
     groups.forEach((g) => { g.dataset.wasOpen = g.open ? '1' : '0'; });
+    if (sharedBlock) sharedBlock.dataset.wasOpen = sharedBlock.open ? '1' : '0';
     root.dataset.filterActive = '1';
   }
   clearHighlights(root);
@@ -131,7 +133,22 @@ function applyFilter(root) {
     const cnt = g.querySelector('summary .count');
     if (cnt) cnt.textContent = filtering ? `(${hits} of ${rows.length})` : `(${rows.length})`;
   }
+  // the "Across components" block is filtered too (it lists component names), but is not counted
+  if (sharedBlock) {
+    const rows = [...sharedBlock.querySelectorAll('tbody tr')];
+    let hits = 0;
+    for (const r of rows) {
+      const hit = !filtering || r.textContent.toLowerCase().includes(needle);
+      r.hidden = !hit;
+      if (hit) { hits++; if (filtering) highlightRow(r, needle); }
+    }
+    sharedBlock.hidden = filtering && (hits === 0 || shown === 0);
+    if (filtering && hits > 0) sharedBlock.open = true;
+    const cnt = sharedBlock.querySelector('summary .count');
+    if (cnt) cnt.textContent = filtering ? `(${hits} of ${rows.length})` : `(${rows.length})`;
+  }
   if (!filtering && root.dataset.filterActive) {
+    if (sharedBlock) sharedBlock.open = sharedBlock.dataset.wasOpen === '1';
     groups.forEach((g) => { g.open = g.dataset.wasOpen === '1'; });
     delete root.dataset.filterActive;
   }
@@ -174,7 +191,7 @@ export function bindDetailInteractions(root) {
     const toggle = ev.target.closest('[data-toggle-all]');
     if (toggle) {
       const open = toggle.dataset.toggleAll === 'open';
-      root.querySelectorAll('details.group:not([hidden])').forEach((d) => { d.open = open; });
+      root.querySelectorAll('details.group:not(.shared):not([hidden])').forEach((d) => { d.open = open; });
       return;
     }
     if (ev.target.closest('[data-clear-filter]')) clearFilter(root, true);
@@ -295,6 +312,20 @@ export function renderDetailBody(e) {
     const openAll = c.changed.length <= OPEN_ALL_UP_TO;
     h.push('<h2>Changes per component</h2>');
     h.push(`<p class="note">Names are the new names from the branch. ${esc(linkNote(e))} “Was” shows the old name when the component was renamed.</p>`);
+
+    // Changes that apply to several components are listed once, here, instead of in every component.
+    if (e.sharedAppearance && e.sharedAppearance.length) {
+      const rowsHtml = e.sharedAppearance.map((s) => {
+        const n = s.components.length;
+        const who = `<details class="where"><summary>${n} components</summary><ul class="plain">` +
+          s.components.map((x) => `<li>${ext(libLink(e, x.id), x.name, 'comp')}${x.total > 1 ? ` <span class="muted">· ${x.variants} of ${x.total} variants</span>` : ''}</li>`).join('') +
+          '</ul></details>';
+        return [lines([describeShared(s)]), who];
+      });
+      h.push(`<details class="group shared" data-shared open><summary><span class="g-name">${esc(SHARED_TITLE)}</span> <span class="count">(${rowsHtml.length})</span></summary>` +
+        `<p class="note">The same change in three or more components. It is not repeated in the components below.</p>` +
+        table(['Change', 'Components'], rowsHtml, [66, 34]) + '</details>');
+    }
     // Filter + counter + expand/collapse in one bar that stays visible while the list scrolls.
     const totalRows = c.changed.length;
     h.push(

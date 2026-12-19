@@ -131,24 +131,42 @@ function countTok(a) {
   }];
 }
 
+// One line of "what changed inside a variant". `a` = { layer, prop, from, to, variants, total, names }
+function appearanceLine(a) {
+  const where = a.layer === '(variant)' ? 'Variant' : a.layer;
+  if (a.prop === 'layer-added') return [T('Layer added: '), C(a.layer), T(` (${a.to})`), ...countTok(a)];
+  if (a.prop === 'layer-removed') return [T('Layer removed: '), C(a.layer), T(` (${a.from})`), ...countTok(a)];
+  if (a.prop === 'graphic') {
+    return a.from || a.to
+      ? [T(`${where} · Graphic replaced: `), C(a.from), T(ARROW), C(a.to), ...countTok(a)]
+      : [T(`${where} · Graphic replaced`), ...countTok(a)];
+  }
+  return [T(`${where} · ${propLabel(a.prop)}: `), C(a.from), T(ARROW), C(a.to), ...countTok(a)];
+}
+
+// A change that applies to several components (entry.sharedAppearance[i]) — same wording, no variant counts.
+export function describeShared(s) {
+  return appearanceLine({ layer: s.layer, prop: s.prop, from: s.from, to: s.to });
+}
+export const SHARED_TITLE = 'Across components';
+
 // What changed inside the variants that changed appearance (needs schema-2 snapshots on both sides).
 function appearanceLines(c) {
   const list = c.appearance || [];
   const out = [];
-  list.slice(0, SHOW_APPEARANCE_LINES).forEach((a) => {
-    if (a.prop === 'layer-added') out.push([T('Layer added: '), C(a.layer), T(` (${a.to})`), ...countTok(a)]);
-    else if (a.prop === 'graphic') out.push([T(`${a.layer === '(variant)' ? 'Variant' : a.layer} · Graphic replaced: `), C(a.from), T(ARROW), C(a.to), ...countTok(a)]);
-    else if (a.prop === 'layer-removed') out.push([T('Layer removed: '), C(a.layer), T(` (${a.from})`), ...countTok(a)]);
-    else out.push([T(`${a.layer === '(variant)' ? 'Variant' : a.layer} · ${propLabel(a.prop)}: `), C(a.from), T(ARROW), C(a.to), ...countTok(a)]);
-  });
+  list.slice(0, SHOW_APPEARANCE_LINES).forEach((a) => out.push(appearanceLine(a)));
   const hidden = Math.max(0, list.length - SHOW_APPEARANCE_LINES) + (c.appearanceMore || 0);
   if (hidden) out.push([T(`+${hidden} more appearance change${hidden === 1 ? '' : 's'}`)]);
+  if (c.appearanceShared) {
+    const n = c.appearanceShared;
+    out.push([T(`${list.length ? '+' : ''}${n} more change${n === 1 ? '' : 's'} shared with other components (see “${SHARED_TITLE}”)`)]);
+  }
   if (c.appearanceUnexplained) {
     // The fingerprint says "changed" but the layer details can't explain it (a property we don't read,
     // or layers we could not match up). Say so instead of leaving the reader guessing.
     const n = c.appearanceUnexplained;
     const v = `${n} variant${n === 1 ? '' : 's'}`;
-    out.push([T(list.length ? `Other appearance changes not captured in detail: ${v}` : `Details not captured for this change (${v})`)]);
+    out.push([T(list.length || c.appearanceShared ? `Other appearance changes not captured in detail: ${v}` : `Details not captured for this change (${v})`)]);
   }
   return out;
 }
