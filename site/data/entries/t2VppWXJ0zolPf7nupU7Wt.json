@@ -3,12 +3,12 @@
   "version": "v2026.12.18.34",
   "title": "CXI-2177-LR-11-12",
   "createdAt": "2026-12-18T08:26:39.925Z",
-  "updatedAt": "2026-12-18T12:17:44.812Z",
+  "updatedAt": "2026-12-19T06:57:00.480Z",
   "branch": {
     "url": "https://www.figma.com/design/e9id05pwA4x9x8DtJgwWXR/branch/t2VppWXJ0zolPf7nupU7Wt/IW-Design-Library",
     "key": "t2VppWXJ0zolPf7nupU7Wt",
     "fileName": "CXI-2177-LR-11-12",
-    "snapshotAt": "2026-12-18T12:17:20.755Z"
+    "snapshotAt": "2026-12-19T06:56:38.821Z"
   },
   "library": {
     "fileName": "IW Design Library",
@@ -178,8 +178,19 @@
           "changed": 1,
           "total": 1
         },
-        "appearance": [],
-        "appearanceUnexplained": 1,
+        "appearance": [
+          {
+            "layer": "Message + Button › Button + Link › Link",
+            "prop": "fill",
+            "from": "Accent Light Mode/Blue/600 (#1575CF)",
+            "to": "Accent Light Mode/Blue/600 (#1072CD)",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              ".Alert Base/Medium"
+            ]
+          }
+        ],
         "appearanceVariants": [
           ".Alert Base/Medium"
         ]
@@ -204,8 +215,19 @@
           "changed": 1,
           "total": 1
         },
-        "appearance": [],
-        "appearanceUnexplained": 1,
+        "appearance": [
+          {
+            "layer": "Link + Additional text › Link",
+            "prop": "fill",
+            "from": "Accent Light Mode/Blue/600 (#1575CF)",
+            "to": "Accent Light Mode/Blue/600 (#1072CD)",
+            "variants": 1,
+            "total": 1,
+            "names": [
+              ".Alert Base/Small"
+            ]
+          }
+        ],
         "appearanceVariants": [
           ".Alert Base/Small"
         ]
@@ -538,8 +560,20 @@
           "changed": 2,
           "total": 16
         },
-        "appearance": [],
-        "appearanceUnexplained": 2,
+        "appearance": [
+          {
+            "layer": "(variant)",
+            "prop": "fill",
+            "from": "Accent Light Mode/Blue/600 (#1575CF)",
+            "to": "Accent Light Mode/Blue/600 (#1072CD)",
+            "variants": 2,
+            "total": 16,
+            "names": [
+              "Desktop · Popular",
+              "Mobile · Popular"
+            ]
+          }
+        ],
         "appearanceVariants": [
           "Device=Desktop, Categories=Popular",
           "Device=Mobile, Categories=Popular"
@@ -2732,31 +2766,10 @@
             ]
           },
           {
-            "layer": "Vector",
-            "prop": "layer-added",
-            "from": "",
-            "to": "vector",
-            "variants": 11,
-            "total": 32,
-            "names": [
-              "Badminton",
-              "Baseball",
-              "Beachvolleyball",
-              "Curling",
-              "Fieldhockey",
-              "Football Australian Rules",
-              "Handball",
-              "Rugby",
-              "Swimming",
-              "Volleyball",
-              "Waterpolo"
-            ]
-          },
-          {
-            "layer": "Vector",
-            "prop": "layer-removed",
-            "from": "vector",
-            "to": "",
+            "layer": "(variant)",
+            "prop": "graphic",
+            "from": "Vector",
+            "to": "Vector",
             "variants": 11,
             "total": 32,
             "names": [
@@ -4869,7 +4882,7 @@
   },
   "status": "in-review",
   "statusInfo": {
-    "checkedAt": "2026-12-18T12:17:44.812Z",
+    "checkedAt": "2026-12-19T06:57:00.480Z",
     "librarySnapshotAt": "2026-12-18T12:15:55.011Z",
     "done": 0,
     "total": 50,
