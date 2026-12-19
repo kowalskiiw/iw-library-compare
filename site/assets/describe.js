@@ -137,6 +137,7 @@ function appearanceLines(c) {
   const out = [];
   list.slice(0, SHOW_APPEARANCE_LINES).forEach((a) => {
     if (a.prop === 'layer-added') out.push([T('Layer added: '), C(a.layer), T(` (${a.to})`), ...countTok(a)]);
+    else if (a.prop === 'graphic') out.push([T(`${a.layer === '(variant)' ? 'Variant' : a.layer} · Graphic replaced: `), C(a.from), T(ARROW), C(a.to), ...countTok(a)]);
     else if (a.prop === 'layer-removed') out.push([T('Layer removed: '), C(a.layer), T(` (${a.from})`), ...countTok(a)]);
     else out.push([T(`${a.layer === '(variant)' ? 'Variant' : a.layer} · ${propLabel(a.prop)}: `), C(a.from), T(ARROW), C(a.to), ...countTok(a)]);
   });
