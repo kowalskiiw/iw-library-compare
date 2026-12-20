@@ -46,7 +46,7 @@ assert.equal(byId['8'], changed[7], 'untouched components are the same objects')
 const flat = (c) => describeComponent(c).lines.map((l) => l.map((t) => t.v).join(''));
 assert.deepEqual(flat(byId['2']), ['Appearance changed', '1 more change shared with other components (see “Across components”)'], flat(byId['2']).join(' | '));
 assert.ok(flat(byId['1']).includes('+1 more change shared with other components (see “Across components”)'), flat(byId['1']).join(' | '));
-assert.equal(describeShared(s.padding).map((t) => t.v).join(''), '… › Checkbox · Padding: 0 0 0 0 → 0 0 2 2');
+assert.equal(describeShared(s.padding).map((t) => t.v).join(''), '… › Checkbox · Padding: top & bottom 0 → 2');
 assert.equal(describeShared(s.fill).map((t) => t.v).join(''), 'Various layers · Fill: Blue/600 (#1575CF) → Blue/600 (#1072CD)');
 assert.deepEqual(flat(byId['8']).slice(1), ['Details not captured for this change (1 variant)'], 'unexplained wording unchanged when nothing is shared');
 const mixed = comp('9', 'Mixed', [], { appearanceShared: 2, appearanceUnexplained: 1 });
