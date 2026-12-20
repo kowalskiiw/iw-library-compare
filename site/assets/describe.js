@@ -5,6 +5,7 @@
 
 const T = (v) => ({ t: 'text', v: String(v) });
 const C = (v) => ({ t: 'code', v: String(v) });
+const N = (v) => ({ t: 'note', v: String(v) });   // secondary remark, shown in light grey
 const ARROW = ' → ';
 
 export function nodeLink(branchUrl, nodeId) {
@@ -131,6 +132,93 @@ function countTok(a) {
   }];
 }
 
+
+// ── readable values ──────────────────────────────────────────────────────────
+// The snapshots store layout, padding and size the way Figma reports them ("HORIZONTAL MIN/MIN FIXED/HUG",
+// "0 0 2 2", "16x20"). For people those become "width fixed → fill", "top & bottom 0 → 2", "16 × 20".
+// Done here, when an entry is displayed, so entries that were written earlier read the same way.
+
+const cap = (x) => (x ? x[0].toUpperCase() + x.slice(1).toLowerCase() : x);
+
+// "HORIZONTAL MIN/CENTER FIXED/HUG" | "HUG/HUG" | "VERTICAL SPACE_BETWEEN/MIN" → named parts, or null
+function parseLayout(raw) {
+  const t = String(raw || '').trim().split(/\s+/).filter(Boolean);
+  const out = { dir: null, main: null, cross: null, w: null, h: null };
+  let sizing = null;
+  if (/^(HORIZONTAL|VERTICAL)$/.test(t[0] || '')) {
+    out.dir = t[0];
+    const a = (t[1] || '').split('/');
+    out.main = a[0] || null; out.cross = a[1] || null;
+    sizing = t[2];
+  } else if (t.length === 1) sizing = t[0];
+  else if (t.length) return null;
+  if (sizing) { const z = sizing.split('/'); out.w = z[0] || null; out.h = z[1] || null; }
+  return out;
+}
+const ALIGN_H = { MIN: 'left', CENTER: 'center', MAX: 'right', SPACE_BETWEEN: 'space between' };
+const ALIGN_V = { MIN: 'top', CENTER: 'middle', MAX: 'bottom', SPACE_BETWEEN: 'space between' };
+// With a horizontal layout the main axis runs left → right; with a vertical one top → bottom.
+function layoutFacts(l) {
+  const horiz = l.dir === 'HORIZONTAL';
+  const vert = l.dir === 'VERTICAL';
+  const mainH = horiz; // main axis is the horizontal one
+  const alignH = !l.dir ? null : (mainH ? l.main : l.cross);
+  const alignV = !l.dir ? null : (mainH ? l.cross : l.main);
+  return {
+    direction: l.dir ? l.dir.toLowerCase() : 'none',
+    'horizontal alignment': alignH ? (ALIGN_H[alignH] || alignH.toLowerCase()) : null,
+    'vertical alignment': alignV ? (ALIGN_V[alignV] || alignV.toLowerCase()) : null,
+    width: l.w ? l.w.toLowerCase() : null,
+    height: l.h ? l.h.toLowerCase() : null,
+    _vert: vert,
+  };
+}
+function layoutDiff(from, to) {
+  const a = parseLayout(from); const b = parseLayout(to);
+  if (!a || !b) return null;
+  const fa = layoutFacts(a); const fb = layoutFacts(b);
+  const out = [];
+  for (const k of ['width', 'height', 'direction', 'horizontal alignment', 'vertical alignment']) {
+    if (fa[k] !== fb[k]) out.push([k, fa[k] || 'none', fb[k] || 'none']);
+  }
+  return out.length ? out : null;
+}
+
+// padding / stroke widths are stored as "left right top bottom"
+const SIDES = ['left', 'right', 'top', 'bottom'];
+function paddingDiff(from, to) {
+  const a = String(from).trim().split(/\s+/); const b = String(to).trim().split(/\s+/);
+  if (a.length !== 4 || b.length !== 4 || ![...a, ...b].every((x) => /^-?[\d.]+$/.test(x))) return null;
+  const groups = new Map();
+  SIDES.forEach((side, i) => {
+    if (a[i] === b[i]) return;
+    const k = `${a[i]}|${b[i]}`;
+    if (!groups.has(k)) groups.set(k, { from: a[i], to: b[i], sides: [] });
+    groups.get(k).sides.push(side);
+  });
+  if (!groups.size) return null;
+  const nameOf = (sides) => {
+    if (sides.length === 4) return 'all sides';
+    const has = (x) => sides.includes(x);
+    if (sides.length === 2 && has('top') && has('bottom')) return 'top & bottom';
+    if (sides.length === 2 && has('left') && has('right')) return 'left & right';
+    return ['top', 'right', 'bottom', 'left'].filter(has).join(', ');
+  };
+  return [...groups.values()].map((g) => [nameOf(g.sides), g.from, g.to]);
+}
+
+// Tokens for "<what>: <from> → <to>" pairs, separated by commas.
+const pairTokens = (pairs) => pairs.flatMap(([what, f, t], i) => [...(i ? [T(', ')] : []), T(`${what} `), C(f), T(ARROW), C(t)]);
+const sizeText = (v) => { const m = /^([\d.]+)x([\d.]+)$/.exec(String(v)); return m ? `${m[1]} × ${m[2]}` : v; };
+
+// → the tokens that follow "<layer> · <Property>: ", or null to fall back to "<from> → <to>"
+function readableChange(a) {
+  if (a.prop === 'layout') { const d = layoutDiff(a.from, a.to); return d ? pairTokens(d.map(([k, f, t]) => [k, cap(f), cap(t)])) : null; }
+  if (a.prop === 'padding') { const d = paddingDiff(a.from, a.to); return d ? pairTokens(d) : null; }
+  if (a.prop === 'size') return [C(sizeText(a.from)), T(ARROW), C(sizeText(a.to))];
+  return null;
+}
+
 // One line of "what changed inside a variant". `a` = { layer, prop, from, to, variants, total, names }
 function appearanceLine(a) {
   const where = a.layer === '(variant)' ? 'Variant' : a.layer;
@@ -141,6 +229,8 @@ function appearanceLine(a) {
       ? [T(`${where} · Graphic replaced: `), C(a.from), T(ARROW), C(a.to), ...countTok(a)]
       : [T(`${where} · Graphic replaced`), ...countTok(a)];
   }
+  const nice = readableChange(a);
+  if (nice) return [T(`${where} · ${propLabel(a.prop)}: `), ...nice, ...countTok(a)];
   return [T(`${where} · ${propLabel(a.prop)}: `), C(a.from), T(ARROW), C(a.to), ...countTok(a)];
 }
 
@@ -159,7 +249,7 @@ function appearanceLines(c) {
   if (hidden) out.push([T(`+${hidden} more appearance change${hidden === 1 ? '' : 's'}`)]);
   if (c.appearanceShared) {
     const n = c.appearanceShared;
-    out.push([T(`${list.length ? '+' : ''}${n} more change${n === 1 ? '' : 's'} shared with other components (see “${SHARED_TITLE}”)`)]);
+    out.push([N(`${list.length ? '+' : ''}${n} more change${n === 1 ? '' : 's'} shared with other components (see “${SHARED_TITLE}”)`)]);
   }
   if (c.appearanceUnexplained) {
     // The fingerprint says "changed" but the layer details can't explain it (a property we don't read,

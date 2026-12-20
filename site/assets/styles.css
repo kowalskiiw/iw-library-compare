@@ -81,6 +81,7 @@ h1 .ver, .entry-title .ver { font-variant-numeric: tabular-nums; }
   background: #F1F4FF; border: 1px solid rgba(113,122,255,.25);
 }
 .panel p + p { margin-top: 8px; }
+.panel > p:first-child { font-size: 14px; line-height: 1.5; }   /* the status sentence */
 .panel .chip { margin-right: 8px; font-weight: 600; }
 .panel .meta { margin-top: 12px; font-size: 12.5px; }
 h2 { margin-top: 48px; font-size: 22px; font-weight: 600; letter-spacing: -.02em; }
@@ -93,8 +94,10 @@ ul.plain li { margin-top: 4px; }
 .note { margin-top: 8px; font-size: 13px; color: var(--text-2); }
 
 .table-wrap { margin-top: 12px; overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; }
-table { width: 100%; min-width: 560px; table-layout: fixed; border-collapse: collapse; font-size: 13px; }
+table { width: 100%; min-width: 560px; table-layout: fixed; border-collapse: collapse; font-size: 12px; }
 th, td { overflow-wrap: anywhere; }
+td code, td .pill { font-size: 11px; }
+.line-note { color: var(--muted); }   /* "+N more … shared with other components" */
 th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 600; background: var(--bg-card); }
 th, td { padding: 9px 12px; vertical-align: top; border-bottom: 1px solid var(--border); }
 tr:last-child td { border-bottom: none; }
@@ -163,11 +166,11 @@ details.group > summary:focus-visible { outline: 2px solid var(--accent); outlin
 details.group > .table-wrap { margin-top: 6px; }
 .g-name { font-weight: 600; }
 details.shared > .note { margin: 4px 6px 8px; }
-details.where > summary { cursor: pointer; color: var(--accent); list-style: none; font-size: 13px; }
+details.where > summary { cursor: pointer; color: var(--accent); list-style: none; font-size: 12px; }
 details.where > summary::-webkit-details-marker { display: none; }
 details.where > summary::after { content: ' ▾'; font-size: 11px; }
 details.where[open] > summary::after { content: ' ▴'; }
-details.where > ul { margin: 6px 0 2px; padding-left: 0; list-style: none; font-size: 13px; }
+details.where > ul { margin: 6px 0 2px; padding-left: 0; list-style: none; font-size: 12px; }
 details.where .muted { color: var(--text-2); }
 
 /* "15 / 48" appearance meter */

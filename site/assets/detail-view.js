@@ -31,6 +31,7 @@ const badge = (b) => `<span class="badge badge-${b.tone}">${esc(b.label)}</span>
 
 const tokens = (ts) => ts.map((t) => {
   if (t.t === 'code') return swatches(t.v) + code(t.v);
+  if (t.t === 'note') return `<span class="line-note">${esc(t.v)}</span>`;
   if (t.t === 'count') {
     const tip = t.names && t.names.length ? t.names.join('\n') + (t.more ? `\n+${t.more} more` : '') : '';
     return tip ? `<span class="vcount" title="${esc(tip)}">${esc(t.v)}</span>` : esc(t.v);
@@ -347,7 +348,7 @@ export function renderDetailBody(e) {
         const d = describeComponent(x);
         const name = (x.oldName ? badge(changeBadge(x, 'changed')) + ' ' : '') + ext(libLink(e, x.id), x.name, 'comp');
         return [name, d.was ? code(d.was) : '—', lines(d.lines)];
-      }), [42, 20, 38]);
+      }), [37, 17, 46]);   // "Changes" column: +20% (38 → 46%)
       h.push(`<details class="group"${openAll ? ' open' : ''}><summary><span class="g-name">${esc(grp.page)}</span> <span class="count">(${grp.items.length})</span></summary>${rows}</details>`);
     }
     h.push('<div class="filter-empty" data-filter-empty hidden><p class="t">No components match “<span data-q></span>”.</p>' +
