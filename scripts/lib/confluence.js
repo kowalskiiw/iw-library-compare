@@ -10,7 +10,8 @@ const esc = (s) =>
   String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const code = (s) => `<code>${esc(s)}</code>`;
 const link = (href, text) => `<a href="${esc(href)}">${esc(text)}</a>`;
-const tokens = (ts) => ts.map((t) => (t.t === 'code' ? code(t.v) : esc(t.v))).join('');
+// 'note' = secondary remark: light grey (Confluence accepts a color style on a span)
+const tokens = (ts) => ts.map((t) => (t.t === 'code' ? code(t.v) : t.t === 'note' ? `<span style="color: rgb(151,160,175);">${esc(t.v)}</span>` : esc(t.v))).join('');
 const lines = (ls) => ls.map(tokens).join('<br/>');
 const h = (n, text) => `<h${n}>${esc(text)}</h${n}>`;
 const ul = (items) => `<ul>${items.map((i) => `<li>${i}</li>`).join('')}</ul>`;
