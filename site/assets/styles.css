@@ -166,10 +166,17 @@ details.group > summary:focus-visible { outline: 2px solid var(--accent); outlin
 details.group > .table-wrap { margin-top: 6px; }
 .g-name { font-weight: 600; }
 details.shared > .note { margin: 4px 6px 8px; }
-details.where > summary { cursor: pointer; color: var(--accent); list-style: none; font-size: 12px; }
+details.where > summary { cursor: pointer; display: flex; align-items: center; gap: 8px; list-style: none; font-size: 12px; }
 details.where > summary::-webkit-details-marker { display: none; }
-details.where > summary::after { content: ' ▾'; font-size: 11px; }
-details.where[open] > summary::after { content: ' ▴'; }
+/* same chevron as the main accordions */
+details.where > summary::before {
+  content: ''; flex: none; width: 6px; height: 6px; margin: 0 2px 0 1px;
+  border-right: 1.5px solid var(--text-2); border-bottom: 1.5px solid var(--text-2);
+  transform: rotate(-45deg); transition: transform .12s;
+}
+details.where[open] > summary::before { transform: rotate(45deg); }
+details.where > summary:hover { color: var(--accent); }
+details.where > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 details.where > ul { margin: 6px 0 2px; padding-left: 0; list-style: none; font-size: 12px; }
 details.where .muted { color: var(--text-2); }
 
